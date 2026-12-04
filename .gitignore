@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+# Textbook PDF is copyrighted; place it in the repo root manually.
+*.pdf
+# Page images are rendered from the PDF by work/render_pages.py.
+work/pages/

@@ -1,0 +1,38 @@
+{
+  "namespace": "KHANH",
+  "schema_version": "README 1.1",
+  "pdf": "Data-AI4I-Hackathon.pdf",
+  "pdf_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+  "generator": "claude-opus-5-5, đọc ảnh trang scan 100 dpi, không dùng ngân hàng câu hỏi khác",
+  "option_shuffle_seed": 20261205,
+  "status": "pending_review",
+  "stats": {
+    "total": 350,
+    "by_level": {
+      "L1": 78,
+      "L2": 155,
+      "L3": 90,
+      "L4": 16,
+      "L5": 11
+    },
+    "by_type": {
+      "single_choice": 286,
+      "multiple_choice": 39,
+      "true_false": 25
+    },
+    "by_chapter": {
+      "1": 14,
+      "2": 134,
+      "3": 32,
+      "4": 149,
+      "5": 21
+    },
+    "answer_letters": {
+      "A": 95,
+      "B": 109,
+      "C": 97,
+      "D": 101
+    },
+    "sc_correct_is_longest_pct": 28
+  }
+}
