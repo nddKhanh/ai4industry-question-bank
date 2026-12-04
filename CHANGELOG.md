@@ -38,9 +38,9 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 | `work/authoring/*.jsonl` | Nguồn duy nhất để sửa câu hỏi (định dạng gọn, mô tả bên dưới) |
 | `work/build.py` | Kiểm tra và sinh `benchmark/`; xáo phương án theo seed cố định |
 | `work/render_pages.py` | Render lại ảnh trang từ PDF |
-| `benchmark/input.jsonl` | Đề đưa cho hệ thống RAG (không chứa đáp án) |
-| `benchmark/gold.jsonl` | Đáp án, bằng chứng, lý do sai, theo schema mục 13 README |
-| `benchmark/review.md` | Bảng rà soát cho người, mỗi câu có trích dẫn và ô tick |
+| `benchmark/questions/input.jsonl` | Đề đưa cho hệ thống RAG (không chứa đáp án); thư mục duy nhất phía RAG được tải |
+| `benchmark/answers/gold.jsonl` | Đáp án, bằng chứng, lý do sai, theo schema mục 13 README |
+| `benchmark/answers/review.md` | Bảng rà soát cho người, mỗi câu có trích dẫn và ô tick |
 | `benchmark/manifest.json` | SHA256 PDF, seed, thống kê |
 
 - Repo: `nddKhanh/ai4industry-question-bank` (private), nhánh `main`.
@@ -58,7 +58,7 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 
 ## Việc còn mở
 
-1. User rà soát `benchmark/review.md` (đối chiếu trích dẫn với ảnh trang), đánh dấu câu sai để sửa.
+1. User rà soát `benchmark/answers/review.md` (đối chiếu trích dẫn với ảnh trang), đánh dấu câu sai để sửa.
 2. Bổ sung câu L4/L5 và câu nhiều đáp án cho gần tỉ lệ mục 14 README (L4 15%, L5 10%, multiple_choice 25%); user chưa chốt có làm hay không.
 3. Chưa có: stress test (mục 10), họ câu biến thể/cache challenge (mục 9), chia split (mục 14), `knowledge_units.jsonl`, `coverage.csv`.
 4. Chưa ra câu cho phụ lục thuật ngữ và các mục "Ghi chú và tài liệu tham khảo".
@@ -70,6 +70,7 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 - 2026-12-05: Không cài gì vào Python hệ thống; dùng `.venv` và `requirements.txt`.
 - 2026-12-05: Sửa lỗi "đáp án đúng là phương án dài nhất".
 - 2026-12-05: Tiền tố ID tạm thời là `KHANH`; có thể đổi sau.
+- 2026-12-05: Câu hỏi và đáp án tách thư mục; phía RAG (Tùng) chỉ tải `benchmark/questions/`, không đọc `benchmark/answers/`.
 
 ## Ghi chú về nguồn
 
@@ -78,6 +79,10 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 - Trang PDF 232 (Hình 4.36): tổng độ dài các ô bức điện Foundation Fieldbus không khớp nhau giữa các lớp; chưa ra câu tính toán về điểm này.
 
 ## Lịch sử
+
+### 2026-12-05 — Tách câu hỏi và đáp án
+- `work/build.py` ghi đề vào `benchmark/questions/`, gold và bảng rà soát vào `benchmark/answers/`; `manifest.json` giữ ở `benchmark/`.
+- Đã kiểm: build lại, nội dung 350 câu không đổi.
 
 ### 2026-12-05 — Tạo repo
 - Tạo repo private `nddKhanh/ai4industry-question-bank`, commit đầu tiên gồm README, CHANGELOG, `work/` (trừ ảnh trang) và `benchmark/`.

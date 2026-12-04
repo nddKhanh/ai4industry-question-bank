@@ -9,6 +9,8 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "work" / "authoring"
 OUT = ROOT / "benchmark"
+Q_DIR = OUT / "questions"  # the only folder the RAG team downloads
+A_DIR = OUT / "answers"  # gold and review, never given to the RAG team
 PDF = ROOT / "Data-AI4I-Hackathon.pdf"
 NS = "KHANH"
 SEED = 20261205
@@ -82,7 +84,8 @@ def main():
         r["ans"] = sorted(old_to_new[a] for a in r["ans"])
         r["why"] = dict(sorted((old_to_new[o], w) for o, w in r["why"].items()))
 
-    OUT.mkdir(exist_ok=True)
+    for d in (Q_DIR, A_DIR):
+        d.mkdir(parents=True, exist_ok=True)
     inputs, golds, review = [], [], ["# Bảng rà soát câu hỏi", "",
                                     f"Trang PDF = trang in + {PAGE_OFFSET}. Ảnh trang ở `work/pages/pNNN.png`.", ""]
     for i, r in enumerate(rows, 1):
@@ -118,12 +121,12 @@ def main():
             review.append(f"- Trang PDF {e['p']} (trang in {e['p'] - PAGE_OFFSET}): \"{e['quote']}\"")
         review += [""] + [f"- Sai {o}: {w}" for o, w in r["why"].items()] + ["", "- [ ] Đã đối chiếu với ảnh trang", ""]
 
-    def dump(name, items):
-        (OUT / name).write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in items), encoding="utf-8")
+    def dump(path, items):
+        path.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in items), encoding="utf-8")
 
-    dump("input.jsonl", inputs)
-    dump("gold.jsonl", golds)
-    (OUT / "review.md").write_text("\n".join(review), encoding="utf-8")
+    dump(Q_DIR / "input.jsonl", inputs)
+    dump(A_DIR / "gold.jsonl", golds)
+    (A_DIR / "review.md").write_text("\n".join(review), encoding="utf-8")
     stats = {
         "total": len(rows),
         "by_level": dict(sorted(collections.Counter(f"L{r['lv']}" for r in rows).items())),
