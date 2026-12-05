@@ -72,6 +72,17 @@ def main():
         print("\n".join(errs))
         sys.exit(1)
 
+    # Blind-solver results (work/verify/*.jsonl): a question is verified when the solver picked exactly the gold options.
+    solved = {}
+    for f in sorted((ROOT / "work" / "verify").glob("*.jsonl")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                v = json.loads(line)
+                solved[v["k"]] = v
+    for r in rows:
+        v = solved.get(r["k"])
+        r["_verified"] = bool(v) and sorted(v["answer_text"]) == sorted(r["opt"][a] for a in r["ans"])
+
     rng = random.Random(SEED)
     for r in rows:
         if r["t"] == "tf" or r.get("keep_order"):
@@ -111,15 +122,20 @@ def main():
             "option_verdicts": {o: ({"correct": True, "reason": r["expl"]} if o in r["ans"]
                                     else {"correct": False, "reason": r["why"][o]}) for o in r["opt"]},
             "rule_ids": r["rules"], "modality": r["mod"], "calculation": r.get("calc"),
-            "suite": "core", "split": "unassigned", "status": "pending_review", "verified": False,
-            "generator": "claude-opus-5-5 (đọc ảnh scan)", "verifier": None, "reviewer": None, "revision": 1,
+            "suite": "core", "split": "unassigned",
+            "status": "verified" if r["_verified"] else "pending_review", "verified": r["_verified"],
+            "generator": "claude-opus-5-5 (đọc ảnh scan)",
+            "verifier": "claude-opus-5-5, solver độc lập không thấy gold" if r["_verified"] else None,
+            "reviewer": "claude-opus-5-5, thay người duyệt theo yêu cầu chủ ngân hàng" if r["_verified"] else None,
+            "revision": 1,
         })
         review += [f"## {qid} · `{r['k']}` · L{r['lv']} · {qtype} · mục {r['sec']}", "", r["q"], ""]
         review += [f"- **{o}.** {v}{'  ✅' if o in r['ans'] else ''}" for o, v in r["opt"].items()]
         review += ["", f"**Đáp án:** {', '.join(r['ans'])}. {r['expl']}", ""]
         for e in r["ev"]:
             review.append(f"- Trang PDF {e['p']} (trang in {e['p'] - PAGE_OFFSET}): \"{e['quote']}\"")
-        review += [""] + [f"- Sai {o}: {w}" for o, w in r["why"].items()] + ["", "- [ ] Đã đối chiếu với ảnh trang", ""]
+        check_line = "- [x] Solver độc lập giải khớp đáp án" if r["_verified"] else "- [ ] Đã đối chiếu với ảnh trang"
+        review += [""] + [f"- Sai {o}: {w}" for o, w in r["why"].items()] + ["", check_line, ""]
 
     def dump(path, items):
         path.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in items), encoding="utf-8")
@@ -130,6 +146,7 @@ def main():
     stats = {
         "total": len(rows),
         "by_level": dict(sorted(collections.Counter(f"L{r['lv']}" for r in rows).items())),
+        "verified": sum(r["_verified"] for r in rows),
         "by_type": dict(collections.Counter(TYPES[r["t"]] for r in rows)),
         "by_chapter": dict(sorted(collections.Counter(r["sec"].split(".")[0] for r in rows).items())),
         "answer_letters": dict(sorted(collections.Counter(a for r in rows if r["t"] != "tf" for a in r["ans"]).items())),

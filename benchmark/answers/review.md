@@ -6566,7 +6566,7 @@ Theo giáo trình, hệ thống nào dưới đây mã hóa bit trên đường 
 - Sai A: CAN mã hóa NRZ sau khi nhồi bit (D11).
 - Sai D: PROFIBUS RS-485 dùng NRZ; Manchester là của PROFIBUS-PA (D09).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000352 · `ext-l4-02` · L4 · multiple_choice · mục 4.7.3
 
@@ -6587,7 +6587,7 @@ Theo giáo trình, phương pháp truy nhập bus của hệ nào dưới đây 
 - Sai C: CAN dùng CSMA/CA (D01).
 - Sai D: Modbus chuẩn dùng chủ/tớ; Token-Passing là của Modbus Plus (D09).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000353 · `ext-l4-03` · L4 · multiple_choice · mục 4.5.2
 
@@ -6606,7 +6606,7 @@ Theo giáo trình, trường hợp nào dưới đây thực hiện giao tiếp 
 - Sai A: Modbus Plus dùng Token-Passing (D01).
 - Sai C: CAN dùng CSMA/CA, mức ưu tiên theo căn cước (D01).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000354 · `ext-l4-04` · L4 · multiple_choice · mục 2.4.6
 
@@ -6627,7 +6627,7 @@ Theo giáo trình, lớp ứng dụng của hệ nào dưới đây sử dụng 
 - Sai A: DP chỉ thực hiện lớp 1 và 2, không dùng FMS (D09).
 - Sai C: AS-I không có lớp ứng dụng theo MMS (D06).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000355 · `ext-l4-05` · L4 · multiple_choice · mục 4.1.1
 
@@ -6647,7 +6647,7 @@ Theo giáo trình, đối chiếu với mô hình OSI, hệ nào dưới đây K
 - Sai B: FMS thực hiện lớp 1, 2 và 7 (D09).
 - Sai C: Modbus là chuẩn thuộc lớp ứng dụng (D06).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000356 · `ext-l4-06` · L4 · multiple_choice · mục 4.7.2
 
@@ -6668,7 +6668,7 @@ Theo giáo trình, trường hợp nào dưới đây giới hạn số trạm t
 - Sai A: AS-I tối đa 31 trạm tớ (D12).
 - Sai B: DeviceNet cho phép 64 trạm (D02).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000357 · `ext-l4-07` · L4 · single_choice · mục 4.1.2
 
@@ -6689,7 +6689,7 @@ Giáo trình tính tổng chiều dài mạng MBP bằng số đoạn mạng nh�
 - Sai B: Lấy số bộ lặp thay cho số đoạn (D10).
 - Sai C: Dùng số đoạn của MBP (D09).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000358 · `ext-l4-08` · L4 · single_choice · mục 4.8.4
 
@@ -6709,7 +6709,7 @@ Theo giáo trình, khung MAC IEEE 802.3 có chiều dài tối thiểu 64 byte, 
 - Sai B: Chỉ tính 46 byte dữ liệu (D10).
 - Sai C: Bỏ qua mở đầu và SFD (D07).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000359 · `ext-l4-09` · L4 · single_choice · mục 4.8.4
 
@@ -6729,7 +6729,7 @@ Theo giáo trình, khung MAC IEEE 802.3 có chiều dài tối thiểu 64 byte, 
 - Sai B: Lấy khoảng cách 2,5 km mà chuẩn dùng để tính khe thời gian, không phải kết quả của phép tính (D11).
 - Sai D: Chỉ tính 46 byte dữ liệu (D10).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000360 · `ext-l4-10` · L4 · single_choice · mục 2.6.1
 
@@ -6749,7 +6749,7 @@ Theo giáo trình, các mạch UART thông dụng truyền mỗi ký tự 8 bit 
 - Sai B: Bỏ qua thừa số (1 − p)^n, chỉ lấy m/n (D10).
 - Sai C: Dùng n = m = 8 (D10).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000361 · `ext-l4-11` · L4 · multiple_choice · mục 4.3
 
@@ -6770,7 +6770,7 @@ Theo giáo trình, so sánh DeviceNet với CAN là nền tảng của nó, phá
 
 - Sai B: DeviceNet ở 125 kbit/s chỉ cho đường trục 500 m; 1000 m là của CAN ở 50 kbit/s (D12).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000362 · `ext-l4-12` · L4 · multiple_choice · mục 3.4
 
@@ -6791,7 +6791,7 @@ Theo giáo trình, đối chiếu các thiết bị liên kết mạng với mô
 - Sai B: Gateway nối được cả hệ không theo OSI (D08).
 - Sai C: Bộ lặp thuộc phần dưới lớp vật lý và không có địa chỉ riêng (D06).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000363 · `ext-l4-13` · L4 · multiple_choice · mục 4.5.2
 
@@ -6812,7 +6812,7 @@ Theo giáo trình, phát biểu nào dưới đây đúng với INTERBUS? Chọn
 
 - Sai D: Kiểm lỗi giữa hai thiết bị kế cận (D11).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000364 · `ext-l4-14` · L4 · multiple_choice · mục 5.2.2
 
@@ -6835,7 +6835,7 @@ Giáo trình nêu hai công nghệ bus trường đi đầu trong các ngành c�
 
 - Sai B: Mỗi đoạn tối đa 32 trạm; 126 là tổng của MBP, FF H1 tổng tới 240 (D12).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000365 · `ext-l4-15` · L4 · single_choice · mục 5.2.2
 
@@ -6855,7 +6855,7 @@ Theo giáo trình, các bài toán tự động hóa thiết bị và máy móc 
 - Sai B: Không thuộc bốn ví dụ; Modbus là chuẩn lớp ứng dụng (D06).
 - Sai C: CAN thuộc bốn ví dụ nhưng định nghĩa lớp liên kết dữ liệu (D06).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000366 · `ext-l4-16` · L4 · single_choice · mục 4.2.8
 
@@ -6875,7 +6875,7 @@ Theo giáo trình, hệ thống SDS được dùng làm hạ tầng truyền th�
 - Sai C: RS-232 chỉ khoảng 30-50 m và không phải chuẩn của SDS (D01).
 - Sai D: RS-422 cũng 1200 m nhưng SDS dựa trên RS-485 (D01).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000367 · `ext-l4-17` · L4 · multiple_choice · mục 2.8.4
 
@@ -6895,7 +6895,7 @@ Theo giáo trình, khi giảm tải mỗi trạm RS-485 xuống còn 1/4 tải �
 - Sai A: Khoảng cách 1200 m không phụ thuộc số trạm (D08).
 - Sai C: Trở kháng đầu vào tăng bốn lần (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000368 · `ext-l4-18` · L4 · single_choice · mục 2.6.1
 
@@ -6915,7 +6915,7 @@ Theo công thức T_MTBF = n/(v·R) trong giáo trình, một bức điện gồ
 - Sai B: Lấy n = 10 bit, quên nhân 11 bit mỗi ký tự (D10).
 - Sai D: Tính 8 bit mỗi ký tự, bỏ bit khởi đầu, kết thúc, chẵn lẻ (D10).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000369 · `ext-l4-19` · L4 · multiple_choice · mục 2.6.1
 
@@ -6937,7 +6937,7 @@ Theo định nghĩa khoảng cách Hamming trong giáo trình (chắc chắn ph�
 - Sai A: k = 5 cho HD = 6 (D10).
 - Sai D: HD = 4 chỉ chắc chắn phát hiện 3 bit (D10).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000370 · `ext-l4-20` · L4 · multiple_choice · mục 2.8.3
 
@@ -6959,7 +6959,7 @@ Theo giáo trình, so sánh RS-422 với RS-485, phát biểu nào dưới đây
 - Sai A: V_CM của RS-485 được nới rộng (D04).
 - Sai C: Trở kháng đầu vào RS-485 lớn gấp ba (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000371 · `ext-l4-21` · L4 · multiple_choice · mục 3.1
 
@@ -6981,7 +6981,7 @@ Theo giáo trình, phát biểu nào dưới đây về các loại cáp truyề
 - Sai B: Cáp quang chỉ hỗ trợ điểm-điểm, dùng hình sao hoặc vòng (D04).
 - Sai C: Sợi chất dẻo tối đa 80 m (D02).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000372 · `ext-l4-22` · L4 · multiple_choice · mục 4.1.8
 
@@ -7001,7 +7001,7 @@ Theo giáo trình, phát biểu nào dưới đây về PROFIBUS-PA và việc g
 - Sai A: PA bỏ qua lớp 7 (D09).
 - Sai D: Segment coupler làm việc ở lớp vật lý và có hạn chế tốc độ (D06).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000373 · `ext-l4-23` · L4 · multiple_choice · mục 4.7.3
 
@@ -7021,7 +7021,7 @@ Theo giáo trình, phát biểu nào dưới đây về Foundation Fieldbus H1 �
 - Sai A: 246 byte là dữ liệu vào/ra tối đa của trạm tớ PROFIBUS-DP; FF là 251 byte (D02).
 - Sai C: Chỉ một khối tài nguyên, không liên kết với khối khác (D08).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000374 · `ext-l4-24` · L4 · multiple_choice · mục 2.5.1
 
@@ -7043,7 +7043,7 @@ Theo cách phân loại phương pháp truy nhập bus ở Hình 2.19 của giá
 - Sai B: Master/Slave và TDMA thuộc truy nhập tiền định (D13).
 - Sai D: Token-Passing thuộc truy nhập tiền định (D13).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000375 · `ext-l4-25` · L4 · multiple_choice · mục 4.8.4
 
@@ -7062,7 +7062,7 @@ Theo giáo trình, phát biểu nào dưới đây về ô hai byte đứng sau 
 
 - Sai C: Phạm vi chỉ gồm lớp vật lý và lớp MAC (D08).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000376 · `ext-l4-26` · L4 · multiple_choice · mục 4.8.9
 
@@ -7082,7 +7082,7 @@ Theo giáo trình, phát biểu nào dưới đây về High Speed Ethernet (HSE
 - Sai A: HSE bổ sung cho H1, nối mạng cấp điều khiển và giám sát (D04).
 - Sai C: HSE dùng DHCP để cấp phát động địa chỉ (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000377 · `ext-l4-27` · L4 · multiple_choice · mục 4.1
 
@@ -7102,7 +7102,7 @@ Theo giáo trình, hệ bus nào dưới đây được nêu là đã chuẩn h�
 
 - Sai D: CAN được chuẩn hóa trong ISO 11898 (D01).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000378 · `ext-l4-28` · L4 · multiple_choice · mục 5.3.2
 
@@ -7124,7 +7124,7 @@ Theo giáo trình, phát biểu nào dưới đây về OPC đúng? Chọn tất
 - Sai A: Giáo trình nói rõ không liên quan tới tự động hóa (D11).
 - Sai B: Đảo vai trò OPC-Server và OPC-Group (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000379 · `ext-l4-29` · L4 · multiple_choice · mục 5.2.1
 
@@ -7144,7 +7144,7 @@ Theo giáo trình, so sánh bus hệ thống với bus trường, phát biểu n
 - Sai C: Bus hệ thống ít trạm hơn, thiết bị đồng nhất hơn (D04).
 - Sai D: Phân biệt ở mục đích sử dụng, tức thiết bị được ghép nối (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000380 · `ext-l4-30` · L4 · multiple_choice · mục 3.4
 
@@ -7165,7 +7165,7 @@ Theo giáo trình, phát biểu nào dưới đây về địa chỉ của các 
 - Sai A: Bộ lặp vẫn được coi là một trạm (D04).
 - Sai B: Bộ lặp không có địa chỉ riêng (D08).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000381 · `ext-l4-31` · L4 · multiple_choice · mục 2.4.4
 
@@ -7185,7 +7185,7 @@ Theo giáo trình, phát biểu nào dưới đây về việc thực hiện cá
 
 - Sai B: Lớp mạng và router không có vai trò trong bus trường (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000382 · `ext-l4-32` · L4 · single_choice · mục 3.1
 
@@ -7205,7 +7205,7 @@ Theo các công thức trong giáo trình, một kênh truyền có băng thông
 - Sai C: Chỉ xét giới hạn Shannon, bỏ ràng buộc tín hiệu nhị phân (D07).
 - Sai D: Nhân 2H với log2(16) (D10).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000383 · `ext-l4-33` · L4 · multiple_choice · mục 4.7.2
 
@@ -7224,7 +7224,7 @@ Theo Bảng 4.9 và phần mô tả cáp truyền của Foundation Fieldbus H1 t
 - Sai A: Loại D chất lượng thấp nhất, hầu như không dùng (D04).
 - Sai D: Loại B chỉ 1200 m, ngắn hơn loại A (D13).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000384 · `ext-l4-34` · L4 · multiple_choice · mục 4.4.4
 
@@ -7245,7 +7245,7 @@ Theo giáo trình, cặp hệ thống và cơ chế kiểm lỗi nào dưới đ
 - Sai A: INTERBUS dùng CRC 16 bit và CNTR 16 bit (D01).
 - Sai C: AS-I dùng bit chẵn lẻ; CRC 15 bit là của CAN (D01).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000385 · `ext-l4-35` · L4 · multiple_choice · mục 4.8.4
 
@@ -7267,7 +7267,7 @@ Theo giáo trình, phát biểu nào dưới đây về phần mở đầu hoặ
 - Sai B: ':' là ký tự khởi đầu của chế độ ASCII (D09).
 - Sai C: PROFIBUS cần 33 bit rỗi; 3,5 thời gian ký tự là của Modbus RTU (D09).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000386 · `ext-l4-36` · L4 · multiple_choice · mục 4.1.2
 
@@ -7287,7 +7287,7 @@ Theo giáo trình, cấu hình nào dưới đây nằm trong giới hạn tốc
 - Sai A: 500 m ứng với 125 kbit/s; 500 kbit/s chỉ 100 m (D13).
 - Sai B: 1 Mbit/s chỉ ở 40 m; 1000 m ứng với 50 kbit/s (D12).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000387 · `ext-l4-37` · L4 · single_choice · mục 4.5.2
 
@@ -7308,7 +7308,7 @@ Theo giáo trình, hệ bus có phần chính của lớp ứng dụng tên là 
 - Sai B: Không phải hình sao (D01).
 - Sai C: Mạch vòng của INTERBUS là tích cực, cáp năm dây (D14).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000388 · `ext-l4-38` · L4 · single_choice · mục 4.6.5
 
@@ -7328,7 +7328,7 @@ Theo giáo trình, phương pháp mã hóa bit APM của AS-I là sự kết h�
 - Sai C: FSK là điều chế tần số (D01).
 - Sai D: NRZ, RZ là mã theo mức, không phải AFP (D01).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000389 · `ext-l4-39` · L4 · single_choice · mục 4.2
 
@@ -7348,7 +7348,7 @@ Theo giáo trình, DeviceNet là một hệ bus được xây dựng trên cơ s
 - Sai C: Siemens, Synergetic gắn với Industrial Ethernet (D01).
 - Sai D: IEC 61158 là chuẩn của PROFIBUS, FF (D02).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000390 · `ext-l4-40` · L4 · multiple_choice · mục 2.8.4
 
@@ -7369,7 +7369,7 @@ Theo giáo trình, phát biểu nào dưới đây về trở đầu cuối đú
 - Sai A: Đây là sai lầm giáo trình cảnh báo (D04).
 - Sai B: Chọn tương đương trở kháng đặc trưng (D10).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000391 · `ext-l4-41` · L4 · multiple_choice · mục 4.8.2
 
@@ -7388,7 +7388,7 @@ Theo giáo trình (cách đặt ký hiệu và Bảng 4.10), phát biểu nào d
 - Sai C: 10BASE-T chỉ 100 m; 2000 m là của 10BASE-F (D13).
 - Sai D: 10BASE2 dùng cáp đồng trục mỏng (D13).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000392 · `ext-l4-42` · L4 · multiple_choice · mục 5.1.2
 
@@ -7409,7 +7409,7 @@ Theo giáo trình, phát biểu nào dưới đây về thiết kế, lắp đ�
 - Sai A: Chỉ khoảng 20% (D02).
 - Sai B: Đảo quan hệ: người dùng coi nhẹ giá thành tổng thể (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000393 · `ext-l4-43` · L4 · multiple_choice · mục 4.1.7
 
@@ -7430,7 +7430,7 @@ Theo giáo trình, phát biểu nào dưới đây về PROFIBUS-DP đúng? Ch�
 - Sai A: DP dùng DDLM; FMS/LLI là của PROFIBUS-FMS (D09).
 - Sai D: 246 byte; 251 byte là của FF (D02).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000394 · `ext-l4-44` · L4 · single_choice · mục 4.2.6
 
@@ -7451,7 +7451,7 @@ Theo giáo trình, thời gian hồi phục của CAN từ khi phát hiện lỗ
 - Sai C: Sai đơn vị khi đổi thời gian bit (D03).
 - Sai D: Dùng tốc độ 1 Mbit/s của khoảng cách 40 m (D13).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000395 · `ext-l4-45` · L4 · single_choice · mục 4.1.5
 
@@ -7472,7 +7472,7 @@ Theo giáo trình, bức điện token của PROFIBUS gồm ba ô SD4, DA, SA, m
 - Sai B: Lấy số bit làm số µs, tức tính ở 1 Mbit/s (D02).
 - Sai D: Tính 8 bit mỗi byte (D10).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000396 · `ext-l4-46` · L4 · single_choice · mục 4.7.4
 
@@ -7492,7 +7492,7 @@ Theo giáo trình, mạng Foundation Fieldbus H1 có tốc độ 31,25 kbit/s v�
 - Sai C: Quên nhân 8 bit mỗi byte (D03).
 - Sai D: Dùng tốc độ 1 Mbit/s của phiên bản dự định (D09).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000397 · `ext-l5-01` · L5 · multiple_choice · mục 4.2.5
 
@@ -7513,7 +7513,7 @@ Theo giáo trình, phát biểu nào dưới đây về mức trội, mức lặ
 - Sai A: Căn cước không phải địa chỉ đích (D11).
 - Sai C: Khung dữ liệu được ưu tiên (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000398 · `ext-l5-02` · L5 · multiple_choice · mục 4.1.5
 
@@ -7533,7 +7533,7 @@ Theo giáo trình, phát biểu nào dưới đây về địa chỉ trong PROFI
 - Sai B: Địa chỉ 0 gửi đồng loạt là qui ước của Modbus (D09).
 - Sai C: SA chỉ từ 0-126 (D12).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000399 · `ext-l5-03` · L5 · multiple_choice · mục 4.8.4
 
@@ -7552,7 +7552,7 @@ Theo giáo trình, phát biểu nào dưới đây về chiều dài khung tối
 - Sai C: Ô PAD lấp đầy, không loại bỏ bức điện (D11).
 - Sai D: Điều kiện cho 2500 m chỉ cần 32 byte; 64 byte có tính trễ bốn bộ lặp (D07).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000400 · `ext-l5-04` · L5 · multiple_choice · mục 2.5.6
 
@@ -7573,7 +7573,7 @@ Theo các điều kiện ràng buộc trong giáo trình, phát biểu nào dư�
 - Sai A: lv < 10^8·n: tăng n thì cho phép tăng l (D04).
 - Sai C: Bất đẳng thức ngặt: chiều dài phải nhỏ hơn 100 m (D12).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000401 · `ext-l5-05` · L5 · multiple_choice · mục 2.8.4
 
@@ -7593,7 +7593,7 @@ Theo giáo trình, phát biểu nào dưới đây về giới hạn của RS-48
 - Sai C: RS-485 không qui định cáp và bộ nối (D08).
 - Sai D: 1,5 V là mức ở bộ kích thích; bên thu cần 200 mV (D13).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000402 · `ext-l5-06` · L5 · multiple_choice · mục 4.1
 
@@ -7613,7 +7613,7 @@ Theo giáo trình, phát biểu nào dưới đây về ba biến thể PROFIBUS
 - Sai A: Cả ba dùng chung FDL (D04).
 - Sai B: DP và PA bỏ qua lớp 7, không phải FMS (D09).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000403 · `ext-l5-07` · L5 · multiple_choice · mục 2.7.3
 
@@ -7634,7 +7634,7 @@ Theo giáo trình, hệ thống hoặc phương pháp nào dưới đây biểu 
 - Sai A: NRZ dùng mức tín hiệu, không dùng sườn (D01).
 - Sai B: Cách này dùng sườn lên cho bit 1 (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000404 · `ext-l5-08` · L5 · multiple_choice · mục 4.2.7
 
@@ -7655,7 +7655,7 @@ Theo giáo trình, phát biểu nào dưới đây về nhồi bit và cờ lỗ
 - Sai B: Sáu bit lặn là cờ lỗi bị động (D09).
 - Sai D: Nhồi bit thường không được coi là phương pháp độc lập (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000405 · `ext-l5-09` · L5 · multiple_choice · mục 4.1.7
 
@@ -7663,8 +7663,8 @@ Theo giáo trình, phát biểu nào dưới đây về hoạt động của PRO
 
 - **A.** Sau lệnh SYNC, đầu ra của các trạm tớ trong nhóm được giữ nguyên cho tới khi nhận lệnh SYNC tiếp theo  ✅
 - **B.** Qua DDLM_Read và DDLM_Write, mỗi khe cắm cho phép truy nhập tối đa 512 tập dữ liệu
-- **C.** Nếu tham số đó không được đặt, trạm chủ dừng mọi trao đổi dữ liệu khi một trạm tớ có sự cố
-- **D.** Trạm chủ chỉ đặt đầu ra các trạm tớ về trạng thái an toàn và chuyển về CLEAR khi một trạm tớ có sự cố nếu tham số tương ứng được chọn đặt  ✅
+- **C.** Nếu tham số cấu hình "auto-clear" không được đặt, trạm chủ dừng mọi trao đổi dữ liệu khi một trạm tớ có sự cố
+- **D.** Trạm chủ chỉ đặt đầu ra các trạm tớ về trạng thái an toàn và chuyển về CLEAR khi một trạm tớ có sự cố nếu tham số cấu hình "auto-clear" được chọn đặt  ✅
 
 **Đáp án:** A, D. Chuyển CLEAR chỉ khi tham số được đặt, nếu không trạm chủ giữ OPERATE; SYNC giữ đầu ra tới lệnh SYNC sau. Mỗi khe cắm tối đa 256 tập dữ liệu.
 
@@ -7675,7 +7675,7 @@ Theo giáo trình, phát biểu nào dưới đây về hoạt động của PRO
 - Sai B: Tối đa 256 tập dữ liệu (D02).
 - Sai C: Trạm chủ vẫn giữ trạng thái OPERATE (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000406 · `ext-l5-10` · L5 · multiple_choice · mục 4.1.7
 
@@ -7694,7 +7694,7 @@ Theo giáo trình, chức năng nào dưới đây chỉ được bổ sung từ
 - Sai C: Có từ DP-V0 (D09).
 - Sai D: Có từ DP-V0 (D09).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000407 · `ext-l5-11` · L5 · multiple_choice · mục 2.8
 
@@ -7712,7 +7712,7 @@ Theo giáo trình, phát biểu nào dưới đây về tên gọi và phiên b�
 
 - Sai C: Chữ cái cuối chỉ phiên bản chỉnh lý (D11).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000408 · `ext-l5-12` · L5 · multiple_choice · mục 4.5.4
 
@@ -7733,7 +7733,7 @@ Theo giáo trình, phát biểu nào dưới đây về phát hiện lỗi và a
 - Sai B: Tổng số trạm hạn chế ở 256 (D08).
 - Sai D: Mỗi ký tự được bổ sung 5 bit (D02).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000409 · `ext-l5-13` · L5 · multiple_choice · mục 4.7.2
 
@@ -7754,7 +7754,7 @@ Theo giáo trình, cấu hình nào dưới đây nằm trong giới hạn cho p
 - Sai C: Từ 25 trạm trở lên spur tối đa 1 m (D12).
 - Sai D: Tổng số trạm tối đa 126, không nhân 10 × 32 (D10).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000410 · `ext-l5-14` · L5 · single_choice · mục 4.2.5
 
@@ -7774,7 +7774,7 @@ Theo nguyên tắc phân xử của CAN trong giáo trình (bit 0 ứng với m�
 - Sai B: Căn cước lớn nhất, ưu tiên thấp nhất (D04).
 - Sai C: Cùng căn cước nhưng khung yêu cầu thua khung dữ liệu (D11).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000411 · `ext-l5-15` · L5 · multiple_choice · mục 4.7.4
 
@@ -7794,7 +7794,7 @@ Theo giáo trình, hệ nào dưới đây cho phép phần dữ liệu sử d�
 
 - Sai B: CAN tối đa 64 bit = 8 byte; nhầm bit với byte (D03).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000412 · `ext-l5-16` · L5 · multiple_choice · mục 3.5
 
@@ -7813,7 +7813,7 @@ Theo giáo trình, phát biểu nào dưới đây về bộ chia (hub) và bộ
 - Sai B: Vai trò chủ động là của bộ chuyển mạch (D04).
 - Sai C: Mục đích là phân vùng xung đột (D11).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000413 · `ext-l5-17` · L5 · multiple_choice · mục 2.8.2
 
@@ -7832,7 +7832,7 @@ Theo qui định mức điện áp của RS-232 trong giáo trình, phát biểu
 - Sai A: RS-232 truyền không đối xứng; chênh lệch đối xứng là RS-422/485 (D01).
 - Sai C: +5 V ứng với logic 0 (D04).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000414 · `ext-l5-18` · L5 · multiple_choice · mục 4.4.3
 
@@ -7850,7 +7850,7 @@ Theo giáo trình, phát biểu nào dưới đây về khoảng trống thời 
 
 - Sai B: So nhầm với ngưỡng 3,5 của khoảng mở đầu; trong khung ngưỡng là 1,5 (D12).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000415 · `ext-l5-19` · L5 · multiple_choice · mục 2.8.5
 
@@ -7870,7 +7870,7 @@ Theo giáo trình, phát biểu nào dưới đây về đoạn mạng MBP (IEC 
 - Sai A: Khu vực nguy hiểm thường chỉ 8-10 thiết bị (D12).
 - Sai B: Mỗi đoạn chỉ một bộ nguồn (D08).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000416 · `ext-l5-20` · L5 · multiple_choice · mục 2.4.5
 
@@ -7889,7 +7889,7 @@ Theo giáo trình, phát biểu nào dưới đây về các giao thức trong m
 - Sai A: ICMP thuộc lớp Internet, ngang lớp mạng (D06).
 - Sai D: Đó là đặc điểm của TCP (D01).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000417 · `ext-l5-21` · L5 · single_choice · mục 2.5.5
 
@@ -7909,7 +7909,7 @@ Một mạng Fast Ethernet 100 Mbit/s dùng cáp UTP hạng 5, có 12 trạm n�
 - Sai B: Nhân đôi lần nữa cho khứ hồi, trong khi công thức đã tính 2T_s (D10).
 - Sai D: Nhân thêm số trạm, là thông tin thừa (D10).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000418 · `ext-l5-22` · L4 · single_choice · mục 4.4.3
 
@@ -7929,7 +7929,7 @@ Theo giáo trình, trạm chủ Modbus gửi yêu cầu Read Holding Registers t
 - Sai C: Đảo toàn bộ các bit thay vì chỉ đặt bit cao nhất (D10).
 - Sai D: Giữ nguyên mã hàm như khi không có lỗi (D07).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000419 · `ext-l5-23` · L5 · single_choice · mục 2.6.2
 
@@ -7949,7 +7949,7 @@ Giáo trình nêu ví dụ dùng parity chẵn: dãy bit nguyên bản 1001101 �
 - Sai C: Đặt bit P ở đầu thay vì cuối như ví dụ (D05).
 - Sai D: Kết quả của parity chẵn trong ví dụ (D11).
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000420 · `ext-l5-24` · L5 · true_false · mục 2.5.1
 
@@ -7964,7 +7964,7 @@ Theo giáo trình, vì độ rung (jitter) là thông số quan trọng để đ
 
 - Sai A: Chu kỳ bus không có ý nghĩa ở FF H1.
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000421 · `ext-l5-25` · L5 · true_false · mục 3.4
 
@@ -7979,7 +7979,7 @@ Theo giáo trình, đối chiếu với mô hình OSI, cầu nối (bridge) làm
 
 - Sai A: Nhầm LLC với MAC.
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000422 · `ext-l5-26` · L5 · true_false · mục 3.2.4
 
@@ -7994,7 +7994,7 @@ Theo giáo trình, một thiết bị vào/ra phân tán khác một PLC ở ch�
 
 - Sai A: Đảo vai trò CPU và giao diện mạng.
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000423 · `ext-l5-27` · L5 · true_false · mục 4.3
 
@@ -8010,7 +8010,7 @@ Theo giáo trình, DeviceNet ở tốc độ 500 kbit/s cho phép đường tr�
 
 - Sai A: Qui định của DeviceNet là 100 m ở 500 kbit/s.
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000424 · `ext-l5-28` · L5 · true_false · mục 4.8.5
 
@@ -8025,7 +8025,7 @@ Theo thuật toán BEB trong giáo trình, sau lần xung đột thứ 12, số 
 
 - Sai A: Bỏ qua giới hạn 1023 sau mười lần xung đột.
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000425 · `ext-l5-29` · L5 · true_false · mục 2.6.1
 
@@ -8040,7 +8040,7 @@ Theo công thức T_MTBF = n/(v·R) trong giáo trình, khi giữ nguyên tốc 
 
 - Sai A: Đảo chiều quan hệ trong công thức.
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000426 · `ext-l5-30` · L5 · true_false · mục 3.1.1
 
@@ -8055,7 +8055,7 @@ Theo giáo trình, STP và UTP khác nhau ở điện trở đặc tính: STP th
 
 - Sai A: Cả hai thường là 120 Ω.
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000427 · `ext-l5-31` · L5 · true_false · mục 4.4.3
 
@@ -8070,7 +8070,7 @@ Theo Bảng 4.8 của giáo trình, hàm Modbus 24 (Read FIFO Queue) được m�
 
 - Sai A: Bỏ qua chú thích ngoại lệ của bảng.
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án
 
 ## KHANH-Q-000428 · `ext-l5-32` · L5 · true_false · mục 4.6.2
 
@@ -8085,4 +8085,4 @@ Theo giáo trình, giống như các hệ thống khác có cấu trúc bus, m�
 
 - Sai A: Bỏ qua ngoại lệ của AS-I.
 
-- [ ] Đã đối chiếu với ảnh trang
+- [x] Solver độc lập giải khớp đáp án

@@ -28,7 +28,9 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 - Nguồn: `Data-AI4I-Hackathon.pdf`, bản scan không có lớp chữ, 271 trang.
   Trang PDF = trang in + 15.
   Ảnh từng trang ở `work/pages/pNNN.png` (100 dpi, đọc bằng mắt/LLM thị giác).
-- Đã đọc toàn bộ nội dung chương 1–5 (trang PDF 16–268) và soạn 428 câu, tất cả `status = pending_review`, chưa có người đối chiếu.
+- Đã đọc toàn bộ nội dung chương 1–5 (trang PDF 16–268) và soạn 428 câu.
+- 78 câu `000351`…`000428` có `status = verified`: solver độc lập (không thấy gold) giải khớp đáp án 78/78; 350 câu cũ vẫn `pending_review`.
+  Người duyệt là Claude thay user, không phải người; README dòng 291 yêu cầu người duyệt độc lập nên trường `reviewer` ghi rõ điều này.
 - Phân bố: L1 78, L2 155, L3 90, L4 63, L5 42; single_choice 304, multiple_choice 90, true_false 34; chương 1: 14, 2: 154, 3: 40, 4: 194, 5: 26.
 - So với mục 14 README: L4 14,7% (mục tiêu 15%), L5 9,8% (10%), multiple_choice 21% (25%), true_false 7,9% (10%).
 - 78 câu L4/L5 bổ sung nằm ở `work/authoring/ext1.jsonl` (L4) và `ext2.jsonl` (L5), xếp cuối nên ID `KHANH-Q-000001`…`000350` của câu cũ không đổi; câu mới là `000351`…`000428`.
@@ -39,6 +41,7 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 |---|---|
 | `work/authoring/*.jsonl` | Nguồn duy nhất để sửa câu hỏi (định dạng gọn, mô tả bên dưới) |
 | `work/build.py` | Kiểm tra và sinh `benchmark/`; xáo phương án theo seed cố định |
+| `work/verify/*.jsonl` | Kết quả solver độc lập theo khóa `k` (lưu nội dung phương án đã chọn); câu khớp gold được build đánh `verified` |
 | `work/render_pages.py` | Render lại ảnh trang từ PDF |
 | `benchmark/questions/input.jsonl` | Đề đưa cho hệ thống RAG (không chứa đáp án); thư mục duy nhất phía RAG được tải |
 | `benchmark/answers/gold.jsonl` | Đáp án, bằng chứng, lý do sai, theo schema mục 13 README |
@@ -60,7 +63,7 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 
 ## Việc còn mở
 
-1. User rà soát `benchmark/answers/review.md` (đối chiếu trích dẫn với ảnh trang), đánh dấu câu sai để sửa.
+1. Chạy solver độc lập cho 350 câu cũ (`000001`…`000350`), cùng cách đã làm với 78 câu mới.
 2. multiple_choice còn 21%, thấp hơn mức 25% của mục 14 README; cần thêm khoảng 20 câu nhiều đáp án nếu muốn đạt; user chưa chốt.
 3. Chưa có: stress test (mục 10), họ câu biến thể/cache challenge (mục 9), chia split (mục 14), `knowledge_units.jsonl`, `coverage.csv`.
 4. Chưa ra câu cho phụ lục thuật ngữ và các mục "Ghi chú và tài liệu tham khảo".
@@ -74,6 +77,7 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 - 2026-12-05: Tiền tố ID tạm thời là `KHANH`; có thể đổi sau.
 - 2026-12-05: Câu hỏi và đáp án tách thư mục; phía RAG (Tùng) chỉ tải `benchmark/questions/`, không đọc `benchmark/answers/`.
 - 2026-12-05: Bổ sung câu L4/L5 và câu nhiều đáp án; câu mới ghi vào file riêng xếp cuối để giữ ID câu cũ.
+- 2026-12-05: User không tự đọc câu hỏi; Claude thay user rà soát (solver độc lập + xử lý ghi chú của solver).
 
 ## Ghi chú về nguồn
 
@@ -84,12 +88,18 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 
 ## Lịch sử
 
+### 2026-12-05 — Kiểm chứng 78 câu L4/L5 bằng solver độc lập
+- 3 agent giải 78 câu chỉ từ đề và ảnh trang (được cho số trang bằng chứng, không thấy đáp án, giải thích, trích dẫn): khớp gold 78/78, 77 câu tin cậy cao, 1 câu trung bình.
+- Kết quả lưu ở `work/verify/solver-ext.jsonl`; `work/build.py` đánh `verified` cho câu khớp, `manifest.json` thêm `stats.verified`.
+- Sửa `ext-l5-09` (`000405`): phương án nêu rõ tham số cấu hình "auto-clear" (trang PDF 168), đáp án không đổi.
+- Các ghi chú khác của solver không đổi đáp án và giữ nguyên câu: sách ghi k = 0,66 và 0,67 (trang 79), cáp FF loại C "một hoặc nhiều lõi" ở chữ nhưng "nhiều lõi" ở Bảng 4.9 (câu bám bảng), FF H1 251 byte sát ngưỡng 250.
+- Đã kiểm: build qua validator; `git diff` cho thấy trong `input.jsonl` chỉ câu `000405` đổi.
+
 ### 2026-12-05 — Bổ sung 78 câu L4/L5
 - Thêm `work/authoring/ext1.jsonl` (46 câu L4) và `ext2.jsonl` (31 câu L5, 1 câu L4): 51 câu nhiều đáp án, 18 một đáp án, 9 đúng/sai; 10 câu tính toán.
 - Câu L4 nối bằng chứng liên mục, liên chương (cầu nối qua thực thể trung gian, so sánh, tổng hợp ràng buộc, tính nhiều bước); câu L5 dùng ngoại lệ, giá trị biên, thực thể dễ nhầm, tiền đề sai, thông tin thừa.
 - Bằng chứng lấy lại từ trích dẫn đã đọc ở 350 câu cũ; đã đối chiếu lại ảnh trang 22.
 - Đã kiểm: `work/build.py` qua validator; các phép tính (hiệu suất UART, MTBF, CSMA/CD, Shannon/Nyquist, thời gian khung Ethernet, token PROFIBUS, FF H1, hồi phục CAN) chạy lại bằng Python; `git diff` cho thấy 350 câu cũ trong `benchmark/` không đổi.
-- Chưa kiểm: chưa có người đọc lại 78 câu mới.
 
 ### 2026-12-05 — Tách câu hỏi và đáp án
 - `work/build.py` ghi đề vào `benchmark/questions/`, gold và bảng rà soát vào `benchmark/answers/`; `manifest.json` giữ ở `benchmark/`.
