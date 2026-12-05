@@ -28,9 +28,11 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 - Nguồn: `Data-AI4I-Hackathon.pdf`, bản scan không có lớp chữ, 271 trang.
   Trang PDF = trang in + 15.
   Ảnh từng trang ở `work/pages/pNNN.png` (100 dpi, đọc bằng mắt/LLM thị giác).
-- Đã đọc toàn bộ nội dung chương 1–5 (trang PDF 16–268) và soạn 350 câu, tất cả `status = pending_review`, chưa có người đối chiếu.
-- Phân bố: L1 78, L2 155, L3 90, L4 16, L5 11; single_choice 286, multiple_choice 39, true_false 25; chương 1: 14, 2: 134, 3: 32, 4: 149, 5: 21; 35 câu tính toán.
-- Tỉ lệ câu một đáp án có đáp án đúng là phương án dài nhất: 28% (`sc_correct_is_longest_pct` trong `benchmark/manifest.json`).
+- Đã đọc toàn bộ nội dung chương 1–5 (trang PDF 16–268) và soạn 428 câu, tất cả `status = pending_review`, chưa có người đối chiếu.
+- Phân bố: L1 78, L2 155, L3 90, L4 63, L5 42; single_choice 304, multiple_choice 90, true_false 34; chương 1: 14, 2: 154, 3: 40, 4: 194, 5: 26.
+- So với mục 14 README: L4 14,7% (mục tiêu 15%), L5 9,8% (10%), multiple_choice 21% (25%), true_false 7,9% (10%).
+- 78 câu L4/L5 bổ sung nằm ở `work/authoring/ext1.jsonl` (L4) và `ext2.jsonl` (L5), xếp cuối nên ID `KHANH-Q-000001`…`000350` của câu cũ không đổi; câu mới là `000351`…`000428`.
+- Tỉ lệ câu một đáp án có đáp án đúng là phương án dài nhất: 30% (`sc_correct_is_longest_pct` trong `benchmark/manifest.json`).
 
 ### File và cách chạy
 | Đường dẫn | Vai trò |
@@ -59,7 +61,7 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 ## Việc còn mở
 
 1. User rà soát `benchmark/answers/review.md` (đối chiếu trích dẫn với ảnh trang), đánh dấu câu sai để sửa.
-2. Bổ sung câu L4/L5 và câu nhiều đáp án cho gần tỉ lệ mục 14 README (L4 15%, L5 10%, multiple_choice 25%); user chưa chốt có làm hay không.
+2. multiple_choice còn 21%, thấp hơn mức 25% của mục 14 README; cần thêm khoảng 20 câu nhiều đáp án nếu muốn đạt; user chưa chốt.
 3. Chưa có: stress test (mục 10), họ câu biến thể/cache challenge (mục 9), chia split (mục 14), `knowledge_units.jsonl`, `coverage.csv`.
 4. Chưa ra câu cho phụ lục thuật ngữ và các mục "Ghi chú và tài liệu tham khảo".
 
@@ -71,14 +73,23 @@ File này là điểm vào duy nhất cho mỗi phiên làm việc mới.
 - 2026-12-05: Sửa lỗi "đáp án đúng là phương án dài nhất".
 - 2026-12-05: Tiền tố ID tạm thời là `KHANH`; có thể đổi sau.
 - 2026-12-05: Câu hỏi và đáp án tách thư mục; phía RAG (Tùng) chỉ tải `benchmark/questions/`, không đọc `benchmark/answers/`.
+- 2026-12-05: Bổ sung câu L4/L5 và câu nhiều đáp án; câu mới ghi vào file riêng xếp cuối để giữ ID câu cũ.
 
 ## Ghi chú về nguồn
 
 - Trang PDF 75 (trang in 60): sách ghi Token Ring là IEEE 802.4 và Token Bus là IEEE 802.5, ngược với chuẩn thực tế; chưa ra câu về điểm này.
 - Trang PDF 51 (trang in 36): sách ghi địa chỉ HDLC "4 hoặc 8 bit (tương ứng 32 hoặc 256 địa chỉ)", có vẻ in nhầm; chưa ra câu về điểm này.
+- Trang PDF 65 và 197: sách viết MAP là "Manufacturing Automation Protocol" (trang 65) nhưng là "Manufacturing Message Protocol" (trang 197); chưa ra câu về điểm này.
 - Trang PDF 232 (Hình 4.36): tổng độ dài các ô bức điện Foundation Fieldbus không khớp nhau giữa các lớp; chưa ra câu tính toán về điểm này.
 
 ## Lịch sử
+
+### 2026-12-05 — Bổ sung 78 câu L4/L5
+- Thêm `work/authoring/ext1.jsonl` (46 câu L4) và `ext2.jsonl` (31 câu L5, 1 câu L4): 51 câu nhiều đáp án, 18 một đáp án, 9 đúng/sai; 10 câu tính toán.
+- Câu L4 nối bằng chứng liên mục, liên chương (cầu nối qua thực thể trung gian, so sánh, tổng hợp ràng buộc, tính nhiều bước); câu L5 dùng ngoại lệ, giá trị biên, thực thể dễ nhầm, tiền đề sai, thông tin thừa.
+- Bằng chứng lấy lại từ trích dẫn đã đọc ở 350 câu cũ; đã đối chiếu lại ảnh trang 22.
+- Đã kiểm: `work/build.py` qua validator; các phép tính (hiệu suất UART, MTBF, CSMA/CD, Shannon/Nyquist, thời gian khung Ethernet, token PROFIBUS, FF H1, hồi phục CAN) chạy lại bằng Python; `git diff` cho thấy 350 câu cũ trong `benchmark/` không đổi.
+- Chưa kiểm: chưa có người đọc lại 78 câu mới.
 
 ### 2026-12-05 — Tách câu hỏi và đáp án
 - `work/build.py` ghi đề vào `benchmark/questions/`, gold và bảng rà soát vào `benchmark/answers/`; `manifest.json` giữ ở `benchmark/`.

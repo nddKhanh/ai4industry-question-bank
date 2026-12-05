@@ -6546,3 +6546,1543 @@ Theo giáo trình, khái niệm "Automation" trong "OPC Automation Interface" c�
 - Sai A: Ngược với chú thích của sách.
 
 - [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000351 · `ext-l4-01` · L4 · multiple_choice · mục 4.8.2
+
+Theo giáo trình, hệ thống nào dưới đây mã hóa bit trên đường truyền bằng phương pháp Manchester? Chọn tất cả phương án đúng.
+
+- **A.** CAN, sau bước nhồi bit trên khung dữ liệu
+- **B.** INTERBUS-Loop dùng trong môi trường dễ cháy nổ  ✅
+- **C.** Ethernet theo chuẩn IEEE 802.3  ✅
+- **D.** PROFIBUS-DP trên đường truyền RS-485
+
+**Đáp án:** B, C. Toàn bộ hệ 802.3 dùng mã Manchester; INTERBUS-Loop dùng Manchester để đồng tải nguồn. CAN dùng NRZ, PROFIBUS-DP trên RS-485 dùng NRZ.
+
+- Trang PDF 242 (trang in 227): "Toàn bộ các hệ thống theo chuẩn 802.3 sử dụng chế độ truyền đồng bộ với mã Manchester (xem 2.7)."
+- Trang PDF 211 (trang in 196): "INTERBUS-Loop sử dụng phương pháp mã hóa bit Manchester, cho phép đồng tải nguồn cho các thiết bị qua hai dây dẫn mang tín hiệu."
+- Trang PDF 185 (trang in 170): "Cuối cùng, dãy bit được mã hóa theo phương pháp Non-Return-to-Zero (NRZ)"
+- Trang PDF 152 (trang in 137): "Chế độ truyền tải không đồng bộ và hai chiều không đồng thời. Phương pháp mã hóa bit NRZ."
+
+- Sai A: CAN mã hóa NRZ sau khi nhồi bit (D11).
+- Sai D: PROFIBUS RS-485 dùng NRZ; Manchester là của PROFIBUS-PA (D09).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000352 · `ext-l4-02` · L4 · multiple_choice · mục 4.7.3
+
+Theo giáo trình, phương pháp truy nhập bus của hệ nào dưới đây có sử dụng Token Passing (riêng lẻ hoặc kết hợp với phương pháp khác)? Chọn tất cả phương án đúng.
+
+- **A.** Modbus Plus  ✅
+- **B.** Foundation Fieldbus H1  ✅
+- **C.** CAN
+- **D.** Modbus chuẩn trên RS-232C
+
+**Đáp án:** A, B. Modbus Plus dùng Token-Passing; Foundation Fieldbus kết hợp Master/Slave, Token Passing và TDMA. Modbus chuẩn dùng chủ/tớ, CAN dùng CSMA/CA.
+
+- Trang PDF 206 (trang in 191): "độ truyền có thể lên tới 1 Mbit/s. Kỹ thuật điều khiển truy nhập môi trường ở đây là Token-Passing."
+- Trang PDF 231 (trang in 216): "Phương pháp truy nhập bus ở Foundation Fieldbus là một kết hợp giữa Master/Slave, Token Passing và TDMA."
+- Trang PDF 197 (trang in 182): "Các cổng Modbus chuẩn trên các bộ điều khiển của Modicon cũng như một số nhà sản xuất khác sử dụng giao diện nối tiếp RS-232C. ... Các trạm Modbus giao tiếp với nhau qua cơ chế chủ/tớ (Master/Slave)"
+- Trang PDF 178 (trang in 163): "Do có sự ràng buộc giữa tốc độ truyền và chiều dài dây dẫn trong phương pháp truy nhập bus CSMA/CA, tốc độ truyền tối đa là 1Mbit/s ở khoảng cách 40m và 50kbit/s ở khoảng cách 1000m."
+
+- Sai C: CAN dùng CSMA/CA (D01).
+- Sai D: Modbus chuẩn dùng chủ/tớ; Token-Passing là của Modbus Plus (D09).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000353 · `ext-l4-03` · L4 · multiple_choice · mục 4.5.2
+
+Theo giáo trình, trường hợp nào dưới đây thực hiện giao tiếp theo cách kết hợp Master/Slave với TDMA? Chọn tất cả phương án đúng.
+
+- **A.** Phương pháp truy nhập bus của Modbus Plus
+- **B.** Chế độ đẳng thời bổ sung trong PROFIBUS DP-V2  ✅
+- **C.** Phân xử truy nhập bus theo mã căn cước của CAN
+- **D.** Phương pháp truy nhập bus của INTERBUS  ✅
+
+**Đáp án:** B, D. INTERBUS kết hợp Master/Slave và TDMA; chế độ đẳng thời của DP-V2 cũng là chủ/tớ kết hợp TDMA.
+
+- Trang PDF 209 (trang in 194): "Thực chất, phương pháp truy nhập bus được sử dụng là kết hợp giữa Master/Slave và TDMA"
+- Trang PDF 172 (trang in 157): "phiên bản DP-V2 bổ sung chế độ đẳng thời (isochronous mode), cho phép thực hiện giao tiếp theo cơ chế chủ/tớ kết hợp với TDMA."
+
+- Sai A: Modbus Plus dùng Token-Passing (D01).
+- Sai C: CAN dùng CSMA/CA, mức ưu tiên theo căn cước (D01).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000354 · `ext-l4-04` · L4 · multiple_choice · mục 2.4.6
+
+Theo giáo trình, lớp ứng dụng của hệ nào dưới đây sử dụng tập dịch vụ là tập con của MMS (trực tiếp, hoặc thông qua việc dùng lại dịch vụ FMS của PROFIBUS)? Chọn tất cả phương án đúng.
+
+- **A.** PROFIBUS-DP, với lớp ánh xạ DDLM phía trên lớp 2
+- **B.** Foundation Fieldbus H1, với các dịch vụ FMS ở lớp ứng dụng  ✅
+- **C.** AS-I, với toàn bộ giao thức gói gọn trong lớp vật lý
+- **D.** INTERBUS, với lớp ứng dụng PMS  ✅
+
+**Đáp án:** B, D. PMS của INTERBUS là tập con MMS; FF thực hiện dịch vụ FMS giống PROFIBUS, mà FMS là tập con MMS. DP bỏ qua lớp 7, AS-I chỉ có lớp 1.
+
+- Trang PDF 66 (trang in 51): "Một số ví dụ như FMS (Fieldbus Message Specification) của PROFIBUS, PMS (Peripheral Message Specification) của INTERBUS, MPS (Manufacturing Periodic/aperiodic Services) của WorldFIP và RAC (Remote Access Control) của Bitbus đều là các tập con các dịch vụ MMS."
+- Trang PDF 228 (trang in 213): "Lớp ứng dụng thực hiện các dịch vụ Fieldbus Message Specification (FMS) giống như PROFIBUS (xem 4.1.6). Lớp con FAS (Fieldbus Access Sublayer) có chức năng liên kết FMS với lớp liên kết dữ liệu."
+- Trang PDF 165 (trang in 150): "Đối chiếu với mô hình OSI, PROFIBUS-DP chỉ thực hiện các lớp 1 và 2 vì lý do hiệu suất xử lý giao thức và tính năng thời gian. DP định nghĩa phía trên lớp 7 một lớp ánh xạ liên kết với lớp 2 gọi là DDLM (Direct Data Link Mapper)"
+- Trang PDF 219 (trang in 204): "Để nâng cao hiệu suất và đơn giản hóa việc thực hiện các vi mạch, toàn bộ việc xử lý giao thức của AS-I được gói gọn chỉ trong lớp 1 (lớp vật lý) theo mô hình OSI."
+
+- Sai A: DP chỉ thực hiện lớp 1 và 2, không dùng FMS (D09).
+- Sai C: AS-I không có lớp ứng dụng theo MMS (D06).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000355 · `ext-l4-05` · L4 · multiple_choice · mục 4.1.1
+
+Theo giáo trình, đối chiếu với mô hình OSI, hệ nào dưới đây KHÔNG thực hiện lớp 7 (lớp ứng dụng)? Chọn tất cả phương án đúng.
+
+- **A.** AS-I  ✅
+- **B.** PROFIBUS-FMS
+- **C.** Modbus
+- **D.** PROFIBUS-DP  ✅
+
+**Đáp án:** A, D. PROFIBUS-DP và -PA bỏ qua lớp 7; AS-I gói giao thức trong lớp 1. FMS có lớp 7; Modbus chính là chuẩn lớp ứng dụng.
+
+- Trang PDF 150 (trang in 135): "PROFIBUS chỉ thực hiện các lớp 1, lớp 2 và lớp 7 theo mô hình qui chiếu OSI, như minh họa trên Hình 4.1. Tuy nhiên, PROFIBUS-DP và -PA bỏ qua cả lớp 7 nhằm tối ưu hóa việc trao đổi dữ liệu quá trình giữa cấp điều khiển với cấp chấp hành."
+- Trang PDF 219 (trang in 204): "Để nâng cao hiệu suất và đơn giản hóa việc thực hiện các vi mạch, toàn bộ việc xử lý giao thức của AS-I được gói gọn chỉ trong lớp 1 (lớp vật lý) theo mô hình OSI."
+- Trang PDF 197 (trang in 182): "Theo mô hình ISO/OSI thì Modbus thực chất là một chuẩn giao thức và dịch vụ thuộc lớp ứng dụng"
+
+- Sai B: FMS thực hiện lớp 1, 2 và 7 (D09).
+- Sai C: Modbus là chuẩn thuộc lớp ứng dụng (D06).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000356 · `ext-l4-06` · L4 · multiple_choice · mục 4.7.2
+
+Theo giáo trình, trường hợp nào dưới đây giới hạn số trạm tối đa trong một đoạn mạng là 32? Chọn tất cả phương án đúng.
+
+- **A.** AS-I, tính theo số trạm tớ trong một mạng
+- **B.** DeviceNet, mỗi trạm có một MAC-ID riêng
+- **C.** PROFIBUS dùng kỹ thuật truyền dẫn RS-485  ✅
+- **D.** Foundation Fieldbus H1 khi không dùng bộ lặp  ✅
+
+**Đáp án:** C, D. PROFIBUS RS-485 tối đa 32 trạm mỗi đoạn; FF H1 không quá 32 nếu không dùng bộ lặp. DeviceNet cho phép 64 trạm, AS-I tối đa 31 trạm tớ.
+
+- Trang PDF 152 (trang in 137): "Số lượng tối đa các trạm trong mỗi đoạn mạng là 32. Có thể dùng tối đa 9 bộ lặp tức 10 đoạn mạng. Tổng số trạm tối đa trong một mạng là 126."
+- Trang PDF 230 (trang in 215): "Số trạm cho phép trong một đoạn mạng phụ thuộc vào các yếu tố như công suất nguồn, tiêu hao công suất ở các thiết bị và loại cáp truyền, tuy nhiên không vượt quá 32 nếu không sử dụng bộ lặp."
+- Trang PDF 189 (trang in 174): "Một mạng DeviceNet cho phép ghép nối tối đa 64 trạm."
+- Trang PDF 221 (trang in 206): "Số trạm tớ tối đa trong một mạng là 31, tương ứng với tối đa 124 thiết bị (mỗi trạm tớ ghép nối được tối đa 4 thiết bị)."
+
+- Sai A: AS-I tối đa 31 trạm tớ (D12).
+- Sai B: DeviceNet cho phép 64 trạm (D02).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000357 · `ext-l4-07` · L4 · single_choice · mục 4.1.2
+
+Giáo trình tính tổng chiều dài mạng MBP bằng số đoạn mạng nhân chiều dài tối đa một đoạn (5 đoạn × 1900 m = 9500 m). Áp dụng cùng cách tính cho mạng PROFIBUS RS-485 chạy ở 1500 kbit/s, dùng số bộ lặp tối đa cho phép, tổng chiều dài mạng là bao nhiêu?
+
+- **A.** 4000 m (10 đoạn × 400 m)
+- **B.** 1800 m (9 đoạn × 200 m)
+- **C.** 1000 m (5 đoạn × 200 m)
+- **D.** 2000 m (10 đoạn × 200 m)  ✅
+
+**Đáp án:** D. Bảng 4.1: 1500 kbit/s ứng với 200 m mỗi đoạn; tối đa 9 bộ lặp tức 10 đoạn; 10 × 200 = 2000 m.
+
+- Trang PDF 152 (trang in 137): "Bảng 4.1: Tốc độ (kbit/s) 9,6/19,2/45,45/93,75 | 187.5 | 500 | 1500 | 3000/6000/12000; Chiều dài (mét) 1200 | 1000 | 400 | 200 | 100"
+- Trang PDF 152 (trang in 137): "Số lượng tối đa các trạm trong mỗi đoạn mạng là 32. Có thể dùng tối đa 9 bộ lặp tức 10 đoạn mạng."
+- Trang PDF 154 (trang in 139): "Số lượng bộ lặp tối đa là 4, tức 5 đoạn mạng. Với chiều dài tối đa một đoạn mạng là 1900m, tổng chiều dài của mạng sử dụng kỹ thuật MBP có thể lên tới 9500m."
+
+- Sai A: Lấy nhầm cột 500 kbit/s trong Bảng 4.1 (D13).
+- Sai B: Lấy số bộ lặp thay cho số đoạn (D10).
+- Sai C: Dùng số đoạn của MBP (D09).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000358 · `ext-l4-08` · L4 · single_choice · mục 4.8.4
+
+Theo giáo trình, khung MAC IEEE 802.3 có chiều dài tối thiểu 64 byte, không kể phần mở đầu và byte SFD. Ở tốc độ 10 Mbit/s, thời gian phát một khung tối thiểu tính cả phần mở đầu và byte SFD là bao nhiêu?
+
+- **A.** 56,8 µs
+- **B.** 36,8 µs
+- **C.** 51,2 µs
+- **D.** 57,6 µs  ✅
+
+**Đáp án:** D. Mở đầu 7 byte + SFD 1 byte + khung 64 byte = 72 byte = 576 bit; 576 bit / 10 Mbit/s = 57,6 µs.
+
+- Trang PDF 243 (trang in 228): "Hình 4.43: Cấu trúc khung MAC theo IEEE 802.3/Ethernet — Mở đầu 7 byte | SFD 1 byte | Địa chỉ đích 2/6 byte | Địa chỉ nguồn 2/6 byte | Độ dài/Kiểu gói 2 byte | Dữ liệu 46-1500 byte | PAD | FCS 4 byte"
+- Trang PDF 244 (trang in 229): "chuẩn 802.3 qui định chiều dài khung tối thiểu là 64 byte (51,2µs), không kể phần mở đầu và byte SFD."
+
+- Sai A: Chỉ cộng 5,6 µs của phần mở đầu, quên SFD (D10).
+- Sai B: Chỉ tính 46 byte dữ liệu (D10).
+- Sai C: Bỏ qua mở đầu và SFD (D07).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000359 · `ext-l4-09` · L4 · single_choice · mục 4.8.4
+
+Áp dụng điều kiện ràng buộc của CSMA/CD trong giáo trình (l·v < 100.000.000·n, l tính bằng mét, v bằng bit/s, n bằng bit) cho khung Ethernet tối thiểu 64 byte ở tốc độ 10 Mbit/s, chiều dài đường truyền l phải nhỏ hơn bao nhiêu?
+
+- **A.** 640 m
+- **B.** 2500 m
+- **C.** 5120 m  ✅
+- **D.** 3680 m
+
+**Đáp án:** C. n = 64 × 8 = 512 bit; l < 100.000.000 × 512 / 10.000.000 = 5120 m.
+
+- Trang PDF 79 (trang in 64): "(Chiều dài bức điện n / Tốc độ truyền v) > 2T_s <=> n/v > 2l/(0,66*300.000.000) ... <=> lv < 100.000.000n"
+- Trang PDF 244 (trang in 229): "chuẩn 802.3 qui định chiều dài khung tối thiểu là 64 byte (51,2µs), không kể phần mở đầu và byte SFD."
+
+- Sai A: Dùng n = 64 (byte) thay vì 512 bit (D03).
+- Sai B: Lấy khoảng cách 2,5 km mà chuẩn dùng để tính khe thời gian, không phải kết quả của phép tính (D11).
+- Sai D: Chỉ tính 46 byte dữ liệu (D10).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000360 · `ext-l4-10` · L4 · single_choice · mục 2.6.1
+
+Theo giáo trình, các mạch UART thông dụng truyền mỗi ký tự 8 bit trong một bức điện 11 bit. Áp dụng công thức hiệu suất truyền dữ liệu E = m(1 − p)^n / n cho một ký tự như vậy với tỉ lệ bit lỗi p = 10^-3, E xấp xỉ bằng bao nhiêu?
+
+- **A.** 0,989
+- **B.** 0,727
+- **C.** 0,992
+- **D.** 0,719  ✅
+
+**Đáp án:** D. m = 8, n = 11: E = 8 × 0,999^11 / 11 ≈ 0,7193.
+
+- Trang PDF 37 (trang in 22): "các mạch UART (Universal Asynchronous Receiver/Transmitter) thông dụng dùng bức điện 11 bit, bao gồm 8 bit ký tự, 2 bit khởi đầu cũng như kết thúc và 1 bit kiểm tra lỗi chẵn lẻ."
+- Trang PDF 84 (trang in 69): "E = m (1-p)^n/n; m - Số lượng bit dữ liệu trong mỗi bức điện; n - Chiều dài bức điện; p - Tỉ lệ bit lỗi"
+
+- Sai A: Chỉ tính (1 − p)^n, quên m/n (D10).
+- Sai B: Bỏ qua thừa số (1 − p)^n, chỉ lấy m/n (D10).
+- Sai C: Dùng n = m = 8 (D10).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000361 · `ext-l4-11` · L4 · multiple_choice · mục 4.3
+
+Theo giáo trình, so sánh DeviceNet với CAN là nền tảng của nó, phát biểu nào dưới đây đúng? Chọn tất cả phương án đúng.
+
+- **A.** DeviceNet gán cho mỗi trạm một MAC-ID từ 0 đến 63, trong khi CAN phân biệt thông báo bằng mã căn cước chứ không bằng địa chỉ đích  ✅
+- **B.** Ở tốc độ 125 kbit/s, đường trục DeviceNet được phép dài tới 1000 m như CAN ở tốc độ thấp
+- **C.** Tốc độ cao nhất được qui định cho DeviceNet (500 kbit/s) thấp hơn tốc độ tối đa 1 Mbit/s mà giáo trình nêu cho CAN  ✅
+- **D.** DeviceNet định nghĩa cụ thể giao thức và dịch vụ lớp ứng dụng, phần mà bản thân chuẩn CAN không qui định  ✅
+
+**Đáp án:** A, C, D. DeviceNet dùng MAC-ID 0-63; CAN dùng mã căn cước; DeviceNet tối đa 500 kbit/s so với 1 Mbit/s của CAN; CAN chỉ định nghĩa lớp 2 và phần chính lớp 1, các hệ như DeviceNet định nghĩa lớp ứng dụng.
+
+- Trang PDF 189 (trang in 174): "Một mạng DeviceNet cho phép ghép nối tối đa 64 trạm. Khác với CAN, mỗi thành viên trong một mạng DeviceNet được đặt một địa chỉ trong khoảng từ 0-63, được gọi là MAC-ID (Medium Access Control Identifier)."
+- Trang PDF 178 (trang in 163): "Nội dung mỗi thông báo được các trạm phân biệt qua một mã căn cước (IDENTIFIER). Mã căn cước không nói lên địa chỉ đích của thông báo, mà chỉ biểu diễn ý nghĩa của dữ liệu trong thông báo."
+- Trang PDF 189 (trang in 174): "Ba tốc độ truyền được qui định là 125 kbit/s, 250 kbit/s và 500 kbit/s, tương ứng với các chiều dài tối đa của đường trục là 500 m, 250 m và 100 m."
+- Trang PDF 178 (trang in 163): "tốc độ truyền tối đa là 1Mbit/s ở khoảng cách 40m và 50kbit/s ở khoảng cách 1000m."
+- Trang PDF 177 (trang in 162): "Trong các hệ thống bus tiêu biểu xây dựng trên cơ sở CAN như CANOpen ... DeviceNet (Allen-Bradley) và SDS (Honeywell), giao thức và các dịch vụ của lớp ứng dụng được định nghĩa cụ thể."
+
+- Sai B: DeviceNet ở 125 kbit/s chỉ cho đường trục 500 m; 1000 m là của CAN ở 50 kbit/s (D12).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000362 · `ext-l4-12` · L4 · multiple_choice · mục 3.4
+
+Theo giáo trình, đối chiếu các thiết bị liên kết mạng với mô hình OSI và vai trò của chúng trong bus trường, phát biểu nào dưới đây đúng? Chọn tất cả phương án đúng.
+
+- **A.** Router liên kết mạng trên cơ sở lớp 3, nhưng hầu như không có vai trò trong bus trường  ✅
+- **B.** Gateway chỉ liên kết được các hệ thống theo mô hình bảy lớp OSI
+- **C.** Bộ lặp làm việc ở lớp 2 và có một địa chỉ riêng trong mạng
+- **D.** Cầu nối làm việc trên cơ sở lớp LLC, tức phần trên của lớp 2  ✅
+
+**Đáp án:** A, D. Cầu nối làm việc ở LLC; router ở lớp 3 nhưng lớp 3 hầu như không có ý nghĩa với bus trường.
+
+- Trang PDF 143 (trang in 128): "Đối chiếu với mô hình OSI thì một cầu nối làm việc trên cơ sở lớp LLC, tức phần trên của lớp 2."
+- Trang PDF 144 (trang in 129): "Đối với bus trường, lớp 3 hầu như không có ý nghĩa, vì vậy router chỉ có vai trò quan trọng trong các hệ thống mạng cao cấp hơn như mạng cục bộ (LAN) hoặc mạng diện rộng (WAN)."
+- Trang PDF 142 (trang in 127): "Như Hình 3.23 minh họa, chức năng của một bộ lặp có thể coi như thuộc phần dưới của lớp vật lý nếu đối chiếu với mô hình OSI."
+- Trang PDF 145 (trang in 130): "Chính vì nguyên tắc hoạt động trên lớp ứng dụng, nên gateway cho phép liên kết các hệ thống theo mô hình kiến trúc bảy lớp OSI và cả các hệ thống không theo mô hình này."
+
+- Sai B: Gateway nối được cả hệ không theo OSI (D08).
+- Sai C: Bộ lặp thuộc phần dưới lớp vật lý và không có địa chỉ riêng (D06).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000363 · `ext-l4-13` · L4 · multiple_choice · mục 4.5.2
+
+Theo giáo trình, phát biểu nào dưới đây đúng với INTERBUS? Chọn tất cả phương án đúng.
+
+- **A.** Các dịch vụ lớp 7 (PMS) về cơ bản tương thích với dịch vụ của PROFIBUS-FMS  ✅
+- **B.** Mạng có cấu trúc mạch vòng, mỗi thiết bị đóng vai trò bộ lặp nên tổng chiều dài hệ thống có thể tới 13 km  ✅
+- **C.** Truy nhập bus kết hợp Master/Slave với TDMA và truyền dữ liệu theo kiểu khung tổng hợp  ✅
+- **D.** Kiểm lỗi CRC được thực hiện một lần giữa trạm chủ và trạm cuối cùng của mạch vòng
+
+**Đáp án:** A, B, C. Mỗi thiết bị là bộ lặp (13 km); truy nhập Master/Slave + TDMA, khung tổng hợp; PMS là tập con MMS, tương thích FMS. Kiểm lỗi luôn giữa hai thiết bị kế cận.
+
+- Trang PDF 211 (trang in 196): "Mỗi thiết bị đóng vai trò như một bộ lặp trên mạch vòng, giúp cho chiều dài tổng cộng của một hệ thống INTERBUS có thể lên tới 13 km."
+- Trang PDF 209 (trang in 194): "Thực chất, phương pháp truy nhập bus được sử dụng là kết hợp giữa Master/Slave và TDMA"
+- Trang PDF 211 (trang in 196): "Khác với kiểu truyền thông báo áp dụng trong đại đa số các hệ thống bus trường, INTERBUS sử dụng một phương pháp truyền đặc biệt gọi là khung tổng hợp (summation frame) hoặc thanh ghi dịch"
+- Trang PDF 208 (trang in 193): "Phần chính của lớp ứng dụng của INTERBUS có tên là PMS (Peripheral Message Specification). Giống như FMS ở PROFIBUS, PMS thực chất cũng là một tập con của MMS. Chính vì vậy, các dịch vụ thuộc lớp 7 của INTERBUS về cơ bản tương thích với các dịch vụ của PROFIBUS-FMS."
+- Trang PDF 214 (trang in 199): "Do cấu trúc liên kết điểm-điểm, cơ chế kiểm lỗi luôn được thực hiện giữa hai thiết bị kế cận."
+
+- Sai D: Kiểm lỗi giữa hai thiết bị kế cận (D11).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000364 · `ext-l4-14` · L4 · multiple_choice · mục 5.2.2
+
+Giáo trình nêu hai công nghệ bus trường đi đầu trong các ngành công nghiệp khai thác và chế biến. Theo giáo trình, hai công nghệ này có chung đặc điểm nào ở lớp vật lý? Chọn tất cả phương án đúng.
+
+- **A.** Mã hóa bit theo phương pháp Manchester  ✅
+- **B.** Tối đa 126 trạm trong một đoạn mạng
+- **C.** Tốc độ truyền 31,25 kbit/s  ✅
+- **D.** Dùng tối đa 4 bộ lặp, tổng chiều dài mạng tới 9500 m  ✅
+
+**Đáp án:** A, C, D. Hai công nghệ là FF H1 và PROFIBUS-PA (MBP): cùng 31,25 kbit/s, Manchester, tối đa 4 bộ lặp và 9500 m. 126 là tổng số trạm tối đa của MBP, mỗi đoạn tối đa 32.
+
+- Trang PDF 258 (trang in 243): "Không nghi ngờ gì, hai công nghệ bus trường đi đầu trong lĩnh vực này là Foundation Fieldbus H1 và PROFIBUS-PA."
+- Trang PDF 114 (trang in 99): "Bảng 2.5: Chế độ truyền: Đồng bộ; Mã hóa bit: Manchester code; Tốc độ truyền: 31,25 kbit/s; Cáp truyền: Hai đôi dây xoắn STP"
+- Trang PDF 154 (trang in 139): "Số lượng bộ lặp tối đa là 4, tức 5 đoạn mạng. Với chiều dài tối đa một đoạn mạng là 1900m, tổng chiều dài của mạng sử dụng kỹ thuật MBP có thể lên tới 9500m."
+- Trang PDF 227 (trang in 212): "chỉ loại mạng 31,25 kbit/s - còn gọi là H1 - mới có đầy đủ các đặc tả và được chuẩn hóa trong IEC 61158."
+- Trang PDF 230 (trang in 215): "Có thể sử dụng tối đa 4 bộ lặp, cho phép tăng khoảng cách truyền tối đa lên tổng cộng 9500 mét và nâng tổng số trạm trong toàn mạng lên 240."
+- Trang PDF 230 (trang in 215): "các tín hiệu truyền được mã hóa theo phương pháp Manchester."
+- Trang PDF 114 (trang in 99): "Bảng 2.5: Số trạm: Tối đa 32 trong một đoạn, tổng cộng tối đa 126; Số bộ lặp: Tối đa 4 bộ lặp"
+
+- Sai B: Mỗi đoạn tối đa 32 trạm; 126 là tổng của MBP, FF H1 tổng tới 240 (D12).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000365 · `ext-l4-15` · L4 · single_choice · mục 5.2.2
+
+Theo giáo trình, các bài toán tự động hóa thiết bị và máy móc đơn lẻ cần bus thiết bị có kiến trúc giao thức đơn giản; giáo trình nêu bốn ví dụ tiêu biểu. Trong các hệ dưới đây, hệ nào vừa thuộc bốn ví dụ đó vừa gói gọn toàn bộ xử lý giao thức trong lớp vật lý?
+
+- **A.** PROFIBUS-DP
+- **B.** Modbus
+- **C.** CAN
+- **D.** AS-i  ✅
+
+**Đáp án:** D. Bốn ví dụ là CAN, AS-i, SwiftNet, Sercos; AS-I gói giao thức trong lớp 1.
+
+- Trang PDF 258 (trang in 243): "Các yêu cầu này dẫn đến phải sử dụng các giải pháp bus thiết bị với kiến trúc giao thức đơn giản, phù hợp cho ghép nối trực tiếp các cảm biến và cơ cấu chấp hành, có tính tiền định và giá thành thấp. Một vài ví dụ tiêu biểu là CAN, AS-i, SwiftNet và Sercos."
+- Trang PDF 219 (trang in 204): "Để nâng cao hiệu suất và đơn giản hóa việc thực hiện các vi mạch, toàn bộ việc xử lý giao thức của AS-I được gói gọn chỉ trong lớp 1 (lớp vật lý) theo mô hình OSI."
+
+- Sai A: Không thuộc bốn ví dụ; DP thực hiện lớp 1 và 2 (D01).
+- Sai B: Không thuộc bốn ví dụ; Modbus là chuẩn lớp ứng dụng (D06).
+- Sai C: CAN thuộc bốn ví dụ nhưng định nghĩa lớp liên kết dữ liệu (D06).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000366 · `ext-l4-16` · L4 · single_choice · mục 4.2.8
+
+Theo giáo trình, hệ thống SDS được dùng làm hạ tầng truyền thông trong các hệ DCS của Honeywell. SDS dựa trên chuẩn truyền dẫn nào, và chuẩn đó cho phép khoảng cách tối đa giữa trạm đầu và trạm cuối một đoạn mạng là bao nhiêu?
+
+- **A.** RS-485; tối đa 1200 m  ✅
+- **B.** RS-485; tối đa 500 m
+- **C.** RS-232; tối đa 50 m
+- **D.** RS-422; tối đa 1200 m
+
+**Đáp án:** A. SDS dựa trên RS-485; RS-485 cho phép 1200 m giữa trạm đầu và cuối một đoạn.
+
+- Trang PDF 187 (trang in 172): "SDS (Smart Distributed System) nguyên thể là một phát triển riêng, được sử dụng là cơ sở hạ tầng truyền thông trong các hệ thống điều khiển phân tán (DCS) của Honeywell. ... Dựa trên chuẩn truyền dẫn RS-485, SDS chủ yếu được sử dụng để nối mạng máy tính điều khiển trung tâm với các thiết bị ở cấp chấp hành"
+- Trang PDF 109 (trang in 94): "RS-485 cho phép khoảng cách tối đa giữa trạm đầu và trạm cuối trong một đoạn mạng là 1200m, không phụ thuộc vào số trạm tham gia."
+
+- Sai B: 500 m là chiều dài cáp Modbus Plus không cần bộ lặp (D11).
+- Sai C: RS-232 chỉ khoảng 30-50 m và không phải chuẩn của SDS (D01).
+- Sai D: RS-422 cũng 1200 m nhưng SDS dựa trên RS-485 (D01).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000367 · `ext-l4-17` · L4 · multiple_choice · mục 2.8.4
+
+Theo giáo trình, khi giảm tải mỗi trạm RS-485 xuống còn 1/4 tải đơn vị (1/4UL), phát biểu nào dưới đây đúng? Chọn tất cả phương án đúng.
+
+- **A.** Khoảng cách tối đa giữa trạm đầu và trạm cuối của đoạn mạng tăng lên 4800 m
+- **B.** Số trạm tối đa trong một đoạn mạng tăng lên 128  ✅
+- **C.** Trở kháng đầu vào mỗi trạm giảm đi bốn lần so với một tải đơn vị
+- **D.** Phải giảm tốc độ truyền thông, vì các trạm có trở kháng lớn hoạt động chậm hơn  ✅
+
+**Đáp án:** B, D. 1/4UL nghĩa là tăng trở kháng đầu vào bốn lần để có 128 trạm, đổi lại phải giảm tốc độ; khoảng cách 1200 m không phụ thuộc số trạm.
+
+- Trang PDF 107 (trang in 92): "Gần đây cũng có những cố gắng giảm tải xuống còn 1/2UL hoặc 1/4UL, tức là tăng trở kháng đầu vào lên hai lần hoặc bốn lần, với mục đích tăng số trạm lên 64 hoặc 128. Tuy nhiên, tăng số trạm theo cách này sẽ gắn với việc"
+- Trang PDF 108 (trang in 93): "phải giảm tốc độ truyền thông, vì các trạm có trở kháng lớn sẽ hoạt động chậm hơn."
+- Trang PDF 109 (trang in 94): "RS-485 cho phép khoảng cách tối đa giữa trạm đầu và trạm cuối trong một đoạn mạng là 1200m, không phụ thuộc vào số trạm tham gia."
+
+- Sai A: Khoảng cách 1200 m không phụ thuộc số trạm (D08).
+- Sai C: Trở kháng đầu vào tăng bốn lần (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000368 · `ext-l4-18` · L4 · single_choice · mục 2.6.1
+
+Theo công thức T_MTBF = n/(v·R) trong giáo trình, một bức điện gồm 10 ký tự UART 11 bit (bức điện UART thông dụng) được truyền liên tục ở 19,2 kbit/s (coi 1 kbit = 1000 bit), tỉ lệ lỗi còn lại R = 10^-8. T_MTBF xấp xỉ bằng bao nhiêu?
+
+- **A.** 13,3 ngày
+- **B.** 0,6 ngày
+- **C.** 6,6 ngày  ✅
+- **D.** 4,8 ngày
+
+**Đáp án:** C. n = 10 × 11 = 110 bit; T = 110 / (19.200 × 10^-8) ≈ 572.917 s ≈ 6,63 ngày.
+
+- Trang PDF 83 (trang in 68): "T_MTBF = n/(v*R), với n là chiều dài bức điện tính bằng bit và v là tốc độ truyền tính bằng bit/s."
+- Trang PDF 37 (trang in 22): "các mạch UART (Universal Asynchronous Receiver/Transmitter) thông dụng dùng bức điện 11 bit, bao gồm 8 bit ký tự, 2 bit khởi đầu cũng như kết thúc và 1 bit kiểm tra lỗi chẵn lẻ."
+
+- Sai A: Dùng 9,6 kbit/s thay vì 19,2 kbit/s (D02).
+- Sai B: Lấy n = 10 bit, quên nhân 11 bit mỗi ký tự (D10).
+- Sai D: Tính 8 bit mỗi ký tự, bỏ bit khởi đầu, kết thúc, chẵn lẻ (D10).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000369 · `ext-l4-19` · L4 · multiple_choice · mục 2.6.1
+
+Theo định nghĩa khoảng cách Hamming trong giáo trình (chắc chắn phát hiện k bit lỗi thì HD = k + 1), phát biểu nào dưới đây đúng? Chọn tất cả phương án đúng.
+
+- **A.** CAN phát hiện được tới 5 bit lỗi phân bố ngẫu nhiên, tương ứng HD = 5
+- **B.** Bit chẵn lẻ hai chiều có HD = 4, nên chắc chắn phát hiện được 3 bit lỗi  ✅
+- **C.** Bit chẵn lẻ một chiều có HD = 2, nên chỉ chắc chắn phát hiện 1 bit lỗi  ✅
+- **D.** Mã có HD = 4 (như mã FT2 nêu trong giáo trình) chắc chắn phát hiện được 4 bit lỗi
+
+**Đáp án:** B, C. HD = k + 1: HD 2 → 1 bit; HD 4 → 3 bit. HD 4 không đủ cho 4 bit; 5 bit lỗi tương ứng HD = 6.
+
+- Trang PDF 84 (trang in 69): "Nếu trong một bức điện chỉ có thể phát hiện một cách chắc chắn k bit bị lỗi, thì HD = k+1."
+- Trang PDF 85 (trang in 70): "Nói một cách khác, số bit lỗi chắc chắn phát hiện được ở đây là chỉ 1. Vì vậy, khoảng cách Hamming của phương pháp bit chẵn lẻ một chiều luôn là 2."
+- Trang PDF 87 (trang in 72): "Vậy khoảng cách Hamming của mã dữ liệu thực hiện theo phương pháp này là 4."
+- Trang PDF 90 (trang in 75): "Lớp cấu trúc (format class): FT2; Đa thức phát: G = 11100101, tức x^7 + x^6 + x^5 + x^2 + 1; Khoảng cách Hamming: HD = 4"
+- Trang PDF 184 (trang in 169): "Phát hiện được tới 5 bit lỗi phân bố ngẫu nhiên trong một bức điện"
+
+- Sai A: k = 5 cho HD = 6 (D10).
+- Sai D: HD = 4 chỉ chắc chắn phát hiện 3 bit (D10).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000370 · `ext-l4-20` · L4 · multiple_choice · mục 2.8.3
+
+Theo giáo trình, so sánh RS-422 với RS-485, phát biểu nào dưới đây đúng? Chọn tất cả phương án đúng.
+
+- **A.** Ngưỡng điện áp chế độ chung V_CM của RS-485 hẹp hơn RS-422
+- **B.** RS-422 chỉ cho một trạm phát và 10 trạm nhận; RS-485 dùng chế độ tri-state để nhiều trạm cùng tham gia phát  ✅
+- **C.** Trở kháng đầu vào cho phép của RS-485 nhỏ hơn RS-422
+- **D.** Cả hai dùng tín hiệu chênh lệch đối xứng và cho phép truyền dẫn tới 1200 m  ✅
+
+**Đáp án:** B, D. RS-422 và RS-485 đều chênh lệch đối xứng, 1200 m; RS-422 một trạm phát 10 trạm nhận, RS-485 có tri-state. V_CM của RS-485 nới rộng (-7 V đến 12 V) và trở kháng đầu vào lớn gấp ba.
+
+- Trang PDF 105 (trang in 90): "Khác với RS-232, RS-422 sử dụng tín hiệu điện áp chênh lệch đối xứng giữa hai dây dẫn A và B, nhờ vậy giảm được nhiễu và cho phép tăng chiều dài dây dẫn một cách đáng kể. RS-422 thích hợp cho phạm vi truyền dẫn tới 1200 mét mà không cần bộ lặp."
+- Trang PDF 109 (trang in 94): "RS-485 cho phép khoảng cách tối đa giữa trạm đầu và trạm cuối trong một đoạn mạng là 1200m, không phụ thuộc vào số trạm tham gia."
+- Trang PDF 106 (trang in 91): "RS-422 có khả năng ghép nối điểm-điểm, hoặc điểm-nhiều điểm trong một mạng đơn giản - cụ thể là duy nhất một trạm được phát và 10 trạm có thể nhận tín hiệu."
+- Trang PDF 107 (trang in 92): "một bộ kích thích đều phải đưa về chế độ trở kháng cao mỗi khi rỗi, tạo điều kiện cho các bộ kích thích ở các trạm khác tham gia. Chế độ này được gọi là tri-state."
+- Trang PDF 106 (trang in 91): "Ngưỡng giới hạn qui định cho VCM đối với RS-485 được nới rộng ra khoảng -7V đến 12V, cũng như trở kháng đầu vào cho phép lớn gấp ba lần so với RS-422."
+
+- Sai A: V_CM của RS-485 được nới rộng (D04).
+- Sai C: Trở kháng đầu vào RS-485 lớn gấp ba (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000371 · `ext-l4-21` · L4 · multiple_choice · mục 3.1
+
+Theo giáo trình, phát biểu nào dưới đây về các loại cáp truyền đúng? Chọn tất cả phương án đúng.
+
+- **A.** Cáp đồng trục dải cơ sở có trở đặc tính 50 Ω; trong truyền thông công nghiệp cáp đồng trục chủ yếu dùng ở cấp trên như ControlNet và Ethernet  ✅
+- **B.** Cáp quang hỗ trợ tốt liên kết điểm-nhiều điểm nên thường được dùng với cấu trúc bus
+- **C.** Sợi chất dẻo cho phép truyền tới 2000 m với giá thành thấp và lắp đặt dễ dàng
+- **D.** STP và UTP thường có điện trở đặc tính 120 Ω; STP có thêm lớp che chắn riêng cho từng đôi dây  ✅
+
+**Đáp án:** A, D. Cáp đồng trục dải cơ sở 50 Ω, dùng ở cấp trên; STP/UTP 120 Ω. Cáp quang chỉ hỗ trợ điểm-điểm; sợi chất dẻo tối đa 80 m.
+
+- Trang PDF 121 (trang in 106): "Người ta phân biệt hai loại cáp đồng trục là cáp dải cơ sở (baseband coax) và cáp dải rộng (broadband coax). Loại thứ nhất có trở đặc tính là 50Ω, được sử dụng rộng rãi trong truyền dữ liệu, trong khi loại thứ hai có trở đặc tính 75Ω, thường được sử dụng là môi trường truyền tín hiệu tương tự."
+- Trang PDF 122 (trang in 107): "Vì vậy trong truyền thông công nghiệp, cáp đồng trục chủ yếu được dùng ở các cấp trên (bus hệ thống, bus xí nghiệp) như ControlNet và Ethernet."
+- Trang PDF 119 (trang in 104): "Sự khác nhau giữa STP và UTP ở chỗ, ngoài vỏ bọc chung bên ngoài của cả cáp thì STP còn có thêm một lớp che chắn riêng cho từng đôi dây, như thấy trên Hình 3.3. Điện trở đặc tính của STP và UTP thường là 120Ω."
+- Trang PDF 124 (trang in 109): "Lưu ý rằng, cáp quang chỉ hỗ trợ phương pháp liên kết điểm-điểm, vì thế các cấu trúc mạng được sử dụng phổ biến là hình sao hoặc cấu trúc vòng (tích cực)."
+- Trang PDF 124 (trang in 109): "Sợi chất dẻo cho phép truyền với tốc độ thấp (khoảng vài chục tới vài trăm Mbit/s) và khoảng cách truyền ngắn (tối đa 80m)"
+
+- Sai B: Cáp quang chỉ hỗ trợ điểm-điểm, dùng hình sao hoặc vòng (D04).
+- Sai C: Sợi chất dẻo tối đa 80 m (D02).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000372 · `ext-l4-22` · L4 · multiple_choice · mục 4.1.8
+
+Theo giáo trình, phát biểu nào dưới đây về PROFIBUS-PA và việc ghép nối nó với PROFIBUS-DP đúng? Chọn tất cả phương án đúng.
+
+- **A.** PA thực hiện lớp ứng dụng FMS để trao đổi dữ liệu quá trình với cấp điều khiển
+- **B.** Từ lớp liên kết dữ liệu trở lên PA giống hoàn toàn DP, mỗi thiết bị trường PA được coi như một DP-Slave  ✅
+- **C.** Một link ánh xạ các thiết bị trường của một đoạn MBP thành một trạm tớ duy nhất, không hạn chế tốc độ bên RS-485  ✅
+- **D.** Segment coupler chuyển đổi ở lớp liên kết dữ liệu nên không hạn chế tốc độ bên đoạn RS-485
+
+**Đáp án:** B, C. PA giống DP từ FDL trở lên, thiết bị PA là DP-Slave; link ánh xạ đoạn MBP thành một trạm tớ. Segment coupler làm việc ở lớp vật lý nên hạn chế tốc độ; PA bỏ qua lớp 7.
+
+- Trang PDF 173 (trang in 158): "Xét theo mô hình qui chiếu OSI, PROFIBUS-PA giống hoàn toàn PROFIBUS-DP từ lớp liên kết dữ liệu (FDL) trở lên. ... Mỗi thiết bị trường PA cũng được coi như một DP-Slave."
+- Trang PDF 153 (trang in 138): "Một segment coupler hoạt động theo nguyên tắc chuyển đổi tín hiệu ở lớp vật lý, vì vậy có sự hạn chế về tốc độ truyền bên đoạn RS-485. Trong khi đó, một link ánh xạ toàn bộ các thiết bị trường trong một đoạn MBP thành một trạm tớ duy nhất trong đoạn RS-485, không hạn chế tốc độ truyền bên đoạn RS-485."
+- Trang PDF 150 (trang in 135): "Tuy nhiên, PROFIBUS-DP và -PA bỏ qua cả lớp 7 nhằm tối ưu hóa việc trao đổi dữ liệu quá trình giữa cấp điều khiển với cấp chấp hành."
+
+- Sai A: PA bỏ qua lớp 7 (D09).
+- Sai D: Segment coupler làm việc ở lớp vật lý và có hạn chế tốc độ (D06).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000373 · `ext-l4-23` · L4 · multiple_choice · mục 4.7.3
+
+Theo giáo trình, phát biểu nào dưới đây về Foundation Fieldbus H1 đúng? Chọn tất cả phương án đúng.
+
+- **A.** Dữ liệu sử dụng trong một bức điện tối đa là 246 byte
+- **B.** Khi nhận thông báo Compel Data từ LAS, một trạm gửi dữ liệu tới tất cả các trạm khác theo kiểu publisher/subscriber  ✅
+- **C.** Mỗi thiết bị có thể có nhiều khối tài nguyên, liên kết trực tiếp với các khối AI và AO
+- **D.** LAS quản lý các trạm qua danh sách sống (Live List) và lần lượt gửi pass token tới từng thiết bị trong danh sách  ✅
+
+**Đáp án:** B, D. LAS gửi CD, trạm gửi là publisher; LAS gửi PT theo Live List. Mỗi thiết bị chỉ có một khối tài nguyên đứng một mình; dữ liệu tối đa 251 byte.
+
+- Trang PDF 231 (trang in 216): "Khi đến lượt, một trạm sẽ nhận được một thông báo Compel Data (CD) từ bộ LAS. Sau khi nhận được CD, nó sẽ gửi dữ liệu trong vùng nhớ đệm tới tất cả các trạm khác trong mạng. Trạm gửi đóng vai trò là publisher, các trạm muốn được nhận là subscriber. ... Bộ LAS quản lý tất cả các trạm tham gia vào mạng thông qua một "Danh sách sống" (Live List). Bộ LAS lần lượt gửi pass token (PT) tới từng thiết bị trong danh sách."
+- Trang PDF 236 (trang in 221): "Trong mỗi thiết bị chỉ có một khối tài nguyên duy nhất. Một khối tài nguyên chỉ đứng một mình, không bao giờ có liên kết với các khối khác."
+- Trang PDF 232 (trang in 217): "Dữ liệu sử dụng tối đa là 251 byte trong một bức điện."
+
+- Sai A: 246 byte là dữ liệu vào/ra tối đa của trạm tớ PROFIBUS-DP; FF là 251 byte (D02).
+- Sai C: Chỉ một khối tài nguyên, không liên kết với khối khác (D08).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000374 · `ext-l4-24` · L4 · multiple_choice · mục 2.5.1
+
+Theo cách phân loại phương pháp truy nhập bus ở Hình 2.19 của giáo trình, hệ nào dưới đây dùng phương pháp thuộc nhóm truy nhập ngẫu nhiên? Chọn tất cả phương án đúng.
+
+- **A.** CAN  ✅
+- **B.** INTERBUS
+- **C.** Ethernet do Xerox phát triển ban đầu  ✅
+- **D.** Modbus Plus
+
+**Đáp án:** A, C. Truy nhập ngẫu nhiên gồm CSMA/CD và CSMA/CA. CAN dùng CSMA/CA; Ethernet dùng CSMA/CD. Modbus Plus dùng Token-Passing, INTERBUS dùng Master/Slave + TDMA (tiền định).
+
+- Trang PDF 71 (trang in 56): "Hình 2.19 — Truy nhập tiền định: Master/Slave, TDMA, Token Passing; Truy nhập ngẫu nhiên: CSMA/CD, CSMA/CA"
+- Trang PDF 178 (trang in 163): "Do có sự ràng buộc giữa tốc độ truyền và chiều dài dây dẫn trong phương pháp truy nhập bus CSMA/CA, tốc độ truyền tối đa là 1Mbit/s ở khoảng cách 40m và 50kbit/s ở khoảng cách 1000m."
+- Trang PDF 239 (trang in 224): "Ethernet có xuất xứ là tên gọi một sản phẩm của công ty Xerox, được sử dụng đầu tiên vào năm 1975 để nối mạng 100 trạm máy tính với cáp đồng trục dài 1km, tốc độ truyền 2,94 Mbit/s và áp dụng phương pháp truy nhập bus CSMA/CD."
+- Trang PDF 206 (trang in 191): "Kỹ thuật điều khiển truy nhập môi trường ở đây là Token-Passing."
+- Trang PDF 209 (trang in 194): "Thực chất, phương pháp truy nhập bus được sử dụng là kết hợp giữa Master/Slave và TDMA"
+
+- Sai B: Master/Slave và TDMA thuộc truy nhập tiền định (D13).
+- Sai D: Token-Passing thuộc truy nhập tiền định (D13).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000375 · `ext-l4-25` · L4 · multiple_choice · mục 4.8.4
+
+Theo giáo trình, phát biểu nào dưới đây về ô hai byte đứng sau phần địa chỉ trong khung Ethernet/IEEE 802.3 và các giao thức liên quan đúng? Chọn tất cả phương án đúng.
+
+- **A.** Theo IEEE 802.3, ô này chứa số byte dữ liệu, từ 0 tới 1500  ✅
+- **B.** Theo đặc tả Ethernet, ô này chứa mã giao thức phía trên, ví dụ 0806H chỉ giao thức ARP  ✅
+- **C.** Phạm vi của Ethernet/IEEE 802.3 bao gồm lớp vật lý, lớp MAC và lớp LLC
+- **D.** ARP, giao thức ứng với mã 0806H, thuộc lớp Internet của TCP/IP, đặt ngang lớp mạng của OSI  ✅
+
+**Đáp án:** A, B, D. Ethernet: mã giao thức (0800H IP, 0806H ARP); 802.3: số byte dữ liệu. ARP thuộc lớp Internet (ngang lớp mạng OSI). Phạm vi 802.3 chỉ gồm lớp vật lý và MAC.
+
+- Trang PDF 244 (trang in 229): "Một sự khác nhau giữa Ethernet và IEEE 802.3 là ý nghĩa ô tiếp sau phần địa chỉ. Theo đặc tả Ethernet, hai byte này chứa mã giao thức chuyển gói phía trên. Cụ thể, mã 0800H chỉ giao thức IP (Internet Protocol) và 0806H chỉ giao thức ARP (Address Resolution Protocol). Theo 802.3, ô này chứa số byte dữ liệu (từ 0 tới 1500)."
+- Trang PDF 64 (trang in 49): "Hình 2.18: So sánh TCP/IP với OSI — Lớp Internet: ICMP, IP, ARP, RARP, đặt ngang Lớp mạng của OSI"
+- Trang PDF 239 (trang in 224): "Lớp liên kết dữ liệu được chia thành 2 lớp con là lớp LLC (Logical Link Control) và MAC (Medium Access Control). Như vậy, phạm vi của Ethernet/IEEE 802.3 chỉ bao gồm lớp vật lý và lớp MAC."
+
+- Sai C: Phạm vi chỉ gồm lớp vật lý và lớp MAC (D08).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000376 · `ext-l4-26` · L4 · multiple_choice · mục 4.8.9
+
+Theo giáo trình, phát biểu nào dưới đây về High Speed Ethernet (HSE) đúng? Chọn tất cả phương án đúng.
+
+- **A.** HSE được thiết kế để thay thế mạng H1 ở cấp trường
+- **B.** HSE do Fieldbus Foundation phát triển trên cơ sở Fast Ethernet, tốc độ truyền 100 Mbit/s  ✅
+- **C.** HSE cấp địa chỉ cố định cho các trạm, không dùng giao thức cấp phát động
+- **D.** HSE thay thế các phiên bản 1 Mbit/s và 2,5 Mbit/s từng được dự định cho Foundation Fieldbus  ✅
+
+**Đáp án:** B, D. HSE do FF phát triển trên Fast Ethernet, 100 Mbit/s; thay cho các phiên bản tốc độ cao dự định của FF. HSE bổ sung cho H1 ở cấp trên và dùng DHCP để cấp phát động địa chỉ.
+
+- Trang PDF 249 (trang in 234): "High Speed Ethernet (HSE) là một công nghệ bus do Fieldbus Foundation (FF) phát triển trên cơ sở Fast Ethernet và cũng là một trong tám hệ bus được chuẩn hóa trong IEC 61158 vào cuối năm 1999. Với tốc độ truyền 100 Mbit/s, HSE được thiết kế cho việc nối mạng trên cấp điều khiển và điều khiển giám sát, bổ sung cho mạng H1 cấp thấp (xem 4.7)."
+- Trang PDF 227 (trang in 212): "Trong dự định phát triển, hệ bus này sẽ hỗ trợ 3 loại mạng với các tốc độ truyền 31,25 kbit/s, 1 Mbit/s và 2,5 Mbit/s. Tuy nhiên, cho đến nay chỉ loại mạng 31,25 kbit/s - còn gọi là H1 - mới có đầy đủ các đặc tả và được chuẩn hóa trong IEC 61158. Các phiên bản tốc độ cao hơn được thay thế bằng High-Speed Ethernet (HSE)"
+- Trang PDF 249 (trang in 234): "High Speed Ethernet sử dụng các giao thức chuẩn DHCP (Dynamic Host Control Protocol) và IP (Internet Protocol) cũng như chức năng quản lý hệ thống để cấp phát động địa chỉ cho các trạm."
+
+- Sai A: HSE bổ sung cho H1, nối mạng cấp điều khiển và giám sát (D04).
+- Sai C: HSE dùng DHCP để cấp phát động địa chỉ (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000377 · `ext-l4-27` · L4 · multiple_choice · mục 4.1
+
+Theo giáo trình, hệ bus nào dưới đây được nêu là đã chuẩn hóa trong IEC 61158? Chọn tất cả phương án đúng.
+
+- **A.** PROFIBUS  ✅
+- **B.** Foundation Fieldbus H1  ✅
+- **C.** High Speed Ethernet (HSE)  ✅
+- **D.** CAN
+
+**Đáp án:** A, B, C. PROFIBUS thành IEC 61158 cuối 1999; H1 chuẩn hóa trong IEC 61158; HSE là một trong tám hệ bus trong IEC 61158. CAN được chuẩn hóa trong ISO 11898.
+
+- Trang PDF 149 (trang in 134): "Sau khi được chuẩn hóa quốc gia với DIN 19245, PROFIBUS đã trở thành chuẩn châu Âu EN 50 170 trong năm 1996 và chuẩn quốc tế IEC 61158 vào cuối năm 1999."
+- Trang PDF 227 (trang in 212): "chỉ loại mạng 31,25 kbit/s - còn gọi là H1 - mới có đầy đủ các đặc tả và được chuẩn hóa trong IEC 61158."
+- Trang PDF 249 (trang in 234): "High Speed Ethernet (HSE) là một công nghệ bus do Fieldbus Foundation (FF) phát triển trên cơ sở Fast Ethernet và cũng là một trong tám hệ bus được chuẩn hóa trong IEC 61158 vào cuối năm 1999."
+- Trang PDF 176 (trang in 161): "CAN (Controller Area Network) xuất phát là một phát triển chung của hai hãng Bosch và Intel phục vụ việc nối mạng trong các phương tiện giao thông cơ giới ... sau được chuẩn hóa quốc tế trong ISO 11898."
+
+- Sai D: CAN được chuẩn hóa trong ISO 11898 (D01).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000378 · `ext-l4-28` · L4 · multiple_choice · mục 5.3.2
+
+Theo giáo trình, phát biểu nào dưới đây về OPC đúng? Chọn tất cả phương án đúng.
+
+- **A.** Khái niệm "Automation" trong OPC Automation Interface chỉ kỹ thuật tự động hóa công nghiệp
+- **B.** OPC-Group quản lý toàn bộ việc sử dụng và khai thác dữ liệu, còn OPC-Server tổ chức các phần tử dữ liệu thành nhóm
+- **C.** OPC dựa trên mô hình đối tượng thành phần (D)COM của Microsoft, ban đầu nhằm thay thế trình điều khiển vào/ra và DDE  ✅
+- **D.** Dùng OPC Automation Interface, người lập trình chỉ cần một công cụ RAD như Visual Basic, nhưng tốc độ trao đổi có thể giảm 3-4 lần so với Custom Interfaces  ✅
+
+**Đáp án:** C, D. OPC dựa trên (D)COM, thay thế I/O driver và DDE; Automation Interface dễ lập trình nhưng chậm hơn 3-4 lần. Vai trò Server/Group bị đảo ở C; "Automation" không liên quan tới tự động hóa.
+
+- Trang PDF 264 (trang in 249): "Dựa trên mô hình đối tượng thành phần (D)COM của hãng Microsoft, OPC định nghĩa thêm một số giao diện cho khai thác dữ liệu từ các quá trình kỹ thuật"
+- Trang PDF 265 (trang in 250): "Với mục đích ban đầu là thay thế cho các dạng phần mềm kết nối như trình điều khiển vào/ra (I/O-Drivers) và DDE, OPC qui định một số giao diện chuẩn"
+- Trang PDF 268 (trang in 253): "Người lập trình không cần hiểu biết sâu sắc về COM cũng như C++, mà chỉ cần sử dụng thành thạo một công cụ tạo dựng ứng dụng RAD (rapid application development) như Visual Basic. ... Tốc độ trao đổi dữ liệu có thể giảm tới 3-4 lần so với dùng Custom Interfaces."
+- Trang PDF 266 (trang in 251): "Trong khi OPC-Server có nhiệm vụ quản lí toàn bộ việc sử dụng và khai thác các dữ liệu, thì các đối tượng OPC-Group có chức năng tổ chức các phần tử dữ liệu (Items) thành từng nhóm để tiện cho việc truy nhập."
+- Trang PDF 267 (trang in 252): "Lưu ý khái niệm "Automation" được dùng ở đây hoàn toàn không có liên quan tới kỹ thuật tự động hóa."
+
+- Sai A: Giáo trình nói rõ không liên quan tới tự động hóa (D11).
+- Sai B: Đảo vai trò OPC-Server và OPC-Group (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000379 · `ext-l4-29` · L4 · multiple_choice · mục 5.2.1
+
+Theo giáo trình, so sánh bus hệ thống với bus trường, phát biểu nào dưới đây đúng? Chọn tất cả phương án đúng.
+
+- **A.** Bus hệ thống đòi hỏi thời gian thực ít ngặt nghèo hơn; thời gian phản ứng tiêu biểu khoảng vài trăm miligiây  ✅
+- **B.** Bus hệ thống yêu cầu tốc độ truyền cao hơn nhiều so với bus trường  ✅
+- **C.** Số trạm ghép nối với bus hệ thống thường nhiều hơn và chủng loại đa dạng hơn ở bus trường
+- **D.** Hai khái niệm được phân biệt chủ yếu ở kiểu bus được sử dụng, không phải ở thiết bị được ghép nối
+
+**Đáp án:** A, B. Bus hệ thống: tốc độ cao hơn, thời gian thực ít ngặt nghèo (vài trăm ms), ít trạm hơn và đồng nhất hơn. Sự phân biệt nằm ở mục đích sử dụng.
+
+- Trang PDF 257 (trang in 242): "Bus hệ thống yêu cầu tốc độ truyền cao hơn nhiều so với bus trường. Số lượng trạm ghép nối với bus hệ thống ít hơn hơn ở bus trường, chủng loại thiết bị ghép nối với bus hệ thống cũng đồng nhất hơn. Bus hệ thống đòi hỏi tính năng thời gian thực ít ngặt nghèo hơn bus trường."
+- Trang PDF 22 (trang in 7): "Thời gian phản ứng tiêu biểu nằm trong khoảng một vài trăm miligiây ... Tốc độ truyền thông tiêu biểu của bus hệ thống nằm trong phạm vi từ vài trăm kbit/s đến vài Mbit/s."
+- Trang PDF 22 (trang in 7): "Chú ý sự phân biệt giữa các khái niệm bus trường và bus hệ thống không bắt buộc nằm ở sự khác nhau về kiểu bus được sử dụng, mà ở mục đích sử dụng - hay nói cách khác là ở các thiết bị được ghép nối."
+
+- Sai C: Bus hệ thống ít trạm hơn, thiết bị đồng nhất hơn (D04).
+- Sai D: Phân biệt ở mục đích sử dụng, tức thiết bị được ghép nối (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000380 · `ext-l4-30` · L4 · multiple_choice · mục 3.4
+
+Theo giáo trình, phát biểu nào dưới đây về địa chỉ của các thành phần trong mạng đúng? Chọn tất cả phương án đúng.
+
+- **A.** Bộ lặp không được coi là thành viên của mạng vì không tham gia trực tiếp vào giao tiếp
+- **B.** Bộ lặp có một địa chỉ riêng, nhờ vậy được coi là một trạm trong mạng
+- **C.** Mỗi module giao diện mạng của PLC là một trạm và có một địa chỉ riêng trong mạng của nó  ✅
+- **D.** Router ghép nối n mạng có n địa chỉ, các trạm trong một mạng chỉ nhìn thấy một địa chỉ của router  ✅
+
+**Đáp án:** C, D. Module giao diện là một trạm có địa chỉ; router có n địa chỉ. Bộ lặp không có địa chỉ nhưng vẫn được coi là một trạm.
+
+- Trang PDF 130 (trang in 115): "Lưu ý rằng, ở đây mỗi module giao diện chính là một trạm và có một địa chỉ riêng trong mạng của nó."
+- Trang PDF 144 (trang in 129): "Cũng như các nút mạng khác, tương ứng với mỗi mạng router có một địa chỉ riêng. Như vậy, nếu một router ghép nối n mạng thì bản thân nó có n địa chỉ - các trạm trong một mạng chỉ nhìn thấy một địa chỉ của router."
+- Trang PDF 142 (trang in 127): "Một bộ lặp tuy không có một địa"
+- Trang PDF 143 (trang in 128): "chỉ riêng, không tham gia trực tiếp vào các hoạt động giao tiếp nhưng vẫn được coi là một trạm, hay một thành viên trong mạng."
+
+- Sai A: Bộ lặp vẫn được coi là một trạm (D04).
+- Sai B: Bộ lặp không có địa chỉ riêng (D08).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000381 · `ext-l4-31` · L4 · multiple_choice · mục 2.4.4
+
+Theo giáo trình, phát biểu nào dưới đây về việc thực hiện các lớp OSI trong hệ thống bus trường đúng? Chọn tất cả phương án đúng.
+
+- **A.** Ở Foundation Fieldbus, lớp con FAS liên kết các dịch vụ FMS với lớp liên kết dữ liệu  ✅
+- **B.** Router và chức năng tìm đường của lớp mạng đóng vai trò quan trọng trong bus trường
+- **C.** Ở PROFIBUS-FMS, lớp LLI đảm nhiệm một số chức năng thường thuộc các lớp 3-6, ví dụ tạo và ngắt nối, kiểm soát lưu thông  ✅
+- **D.** Vì hiệu suất và giá thành, bus trường thông thường chỉ thực hiện các lớp 1, 2 và 7  ✅
+
+**Đáp án:** A, C, D. Bus trường thực hiện lớp 1, 2, 7; LLI thay chức năng lớp 3-6 ở FMS; FAS liên kết FMS với lớp 2 ở FF. Router không có vai trò trong bus trường.
+
+- Trang PDF 55 (trang in 40): "vì lý do hiệu suất trao đổi thông tin và giá thành thực hiện, đối với các hệ thống bus trường thông thường chỉ thực hiện các lớp 1, 2 và 7."
+- Trang PDF 151 (trang in 136): "LLI có vai trò trung gian cho FMS kết nối với lớp 2 mà không phụ thuộc vào các thiết bị riêng biệt. Lớp LLI còn có nhiệm vụ thực hiện các chức năng bình thường thuộc các lớp 3-6, ví dụ tạo và ngắt nối, kiểm soát lưu thông."
+- Trang PDF 228 (trang in 213): "Lớp con FAS (Fieldbus Access Sublayer) có chức năng liên kết FMS với lớp liên kết dữ liệu."
+- Trang PDF 60 (trang in 45): "Có thể nhận thấy, lớp mạng không có ý nghĩa đối với một hệ thống truyền thông công nghiệp ... các bộ router thông dụng trong liên kết mạng hoàn toàn không có vai trò gì trong các hệ thống bus trường."
+
+- Sai B: Lớp mạng và router không có vai trò trong bus trường (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000382 · `ext-l4-32` · L4 · single_choice · mục 3.1
+
+Theo các công thức trong giáo trình, một kênh truyền có băng thông H = 3 kHz và tỉ lệ tín hiệu-nhiễu S/N = 15, dùng tín hiệu nhị phân (X = 2). Tốc độ bit tối đa thỏa mãn đồng thời giới hạn Shannon và giới hạn của tín hiệu nhị phân là bao nhiêu?
+
+- **A.** 3 kbit/s
+- **B.** 6 kbit/s  ✅
+- **C.** 12 kbit/s
+- **D.** 24 kbit/s
+
+**Đáp án:** B. Shannon: 3000 × log2(16) = 12 kbit/s. Tín hiệu nhị phân: tốc độ bit không vượt 2H = 6 kbit/s. Giới hạn chặt hơn là 6 kbit/s.
+
+- Trang PDF 118 (trang in 103): "Shannon đã chỉ ra rằng, tốc độ truyền bit tối đa của một kênh truyền dẫn có băng thông H (Hz) và tỉ lệ tín hiệu-nhiễu S/N (signal-to-noise ratio) được tính theo công thức: Tốc độ bit tối đa (bits/s) = H log2 (1+S/N)"
+- Trang PDF 117 (trang in 102): "Đối với các hệ thống mạng truyền thông công nghiệp sử dụng tín hiệu nhị phân, ta có X = 2 và tốc độ bit (tính bằng bit/s) sẽ không bao giờ vượt quá hai lần độ rộng băng thông."
+
+- Sai A: Lấy bằng băng thông, quên hệ số 2 (D10).
+- Sai C: Chỉ xét giới hạn Shannon, bỏ ràng buộc tín hiệu nhị phân (D07).
+- Sai D: Nhân 2H với log2(16) (D10).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000383 · `ext-l4-33` · L4 · multiple_choice · mục 4.7.2
+
+Theo Bảng 4.9 và phần mô tả cáp truyền của Foundation Fieldbus H1 trong giáo trình, phát biểu nào dưới đây đúng? Chọn tất cả phương án đúng.
+
+- **A.** Cáp loại D có chất lượng cao nhất trong bốn loại nên được dùng phổ biến nhất
+- **B.** Cáp loại A là đôi dây xoắn STP #18 AWG (0,8 mm²), chiều dài tối đa 1900 m  ✅
+- **C.** Cáp loại C là đôi dây xoắn nhiều lõi không bọc lót #26 AWG, chiều dài tối đa 400 m  ✅
+- **D.** Cáp loại B cho phép chiều dài lớn hơn cáp loại A vì có nhiều lõi
+
+**Đáp án:** B, C. Bảng 4.9: A 1900 m, B 1200 m, C 400 m, D 200 m; A-D xếp theo chất lượng giảm dần, D hầu như không được dùng.
+
+- Trang PDF 229 (trang in 214): "Bảng 4.9: A | Đôi dây xoắn STP | #18 AWG (0,8 mm²) | 1900 m; B | Đôi dây xoắn nhiều lõi có bọc lót | #22 AWG (0,32 mm²) | 1200 m; C | Đôi dây xoắn nhiều lõi không bọc lót | #26 AWG (0,13 mm²) | 400 m; D | Cáp trơn nhiều lõi, một lớp bọc lót | #16 AWG (1,25 mm²) | 200 m"
+- Trang PDF 228 (trang in 213): "Có 4 loại cáp truyền được đặt tên là A, B, C và D theo thứ tự chất lượng từ cao đến thấp. ... D là loại cáp trơn nhiều lõi có một vỏ bọc chống nhiễu bên ngoài, có chất lượng thấp nhất nên hầu như không được sử dụng."
+
+- Sai A: Loại D chất lượng thấp nhất, hầu như không dùng (D04).
+- Sai D: Loại B chỉ 1200 m, ngắn hơn loại A (D13).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000384 · `ext-l4-34` · L4 · multiple_choice · mục 4.4.4
+
+Theo giáo trình, cặp hệ thống và cơ chế kiểm lỗi nào dưới đây đúng? Chọn tất cả phương án đúng.
+
+- **A.** INTERBUS: mã LRC 8 bit đặt sau phần dữ liệu sử dụng
+- **B.** Modbus chế độ RTU: mã CRC 16 bit, byte thấp được gửi trước  ✅
+- **C.** AS-I: mã CRC 15 bit ở cuối mỗi bức điện của trạm chủ
+- **D.** Modbus chế độ ASCII: mã LRC 8 bit, bằng phần bù hai của tổng các byte địa chỉ, mã hàm và dữ liệu  ✅
+
+**Đáp án:** B, D. RTU dùng CRC 16 bit, byte thấp trước; ASCII dùng LRC 8 bit phần bù hai. AS-I dùng bit chẵn lẻ; INTERBUS dùng CRC 16 bit + CNTR.
+
+- Trang PDF 205 (trang in 190): "Mã CRC được áp dụng trong chế độ RTU dài 16 bit. Đa thức phát được sử dụng G = 1010 0000 0000 0001. Khi đưa vào khung thông báo, byte thấp của mã CRC được gửi đi trước, tiếp sau là byte cao."
+- Trang PDF 205 (trang in 190): "Dãy bit nguồn được áp dụng để tính mã LRC bao gồm phần địa chỉ, mã hàm và phần dữ liệu. Các ô khởi đầu cũng như kết thúc khung không tham gia vào tính toán. Mã LRC ở đây dài 8 bit (truyền hai ký tự ASCII), được tính bằng cách cộng đại số toàn bộ các byte của dãy bit nguồn (không để ý tới tràn), sau đó lấy phần bù hai của kết quả."
+- Trang PDF 219 (trang in 204): "chức năng bảo toàn dữ liệu lại dựa vào phương pháp bit chẵn lẻ kết hợp với cách mã hóa bit"
+- Trang PDF 214 (trang in 199): "Cuối phần dữ liệu là 32 bit thông tin kiểm lỗi khung FCS, trong đó 16 bit đầu là mã CRC và 16 bit sau (CNTR) chứa thông tin chi tiết về trạng thái lỗi."
+
+- Sai A: INTERBUS dùng CRC 16 bit và CNTR 16 bit (D01).
+- Sai C: AS-I dùng bit chẵn lẻ; CRC 15 bit là của CAN (D01).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000385 · `ext-l4-35` · L4 · multiple_choice · mục 4.8.4
+
+Theo giáo trình, phát biểu nào dưới đây về phần mở đầu hoặc khoảng đồng bộ trước một bức điện đúng? Chọn tất cả phương án đúng.
+
+- **A.** Foundation Fieldbus H1: ô mở đầu gồm 8 bit 1 và 0 luân phiên, có thể dài hơn 1 byte khi dùng bộ lặp  ✅
+- **B.** Modbus chế độ RTU: thông báo bắt đầu bằng ký tự ':'
+- **C.** PROFIBUS: trước một khung yêu cầu cần khoảng rỗi tối thiểu 3,5 thời gian ký tự
+- **D.** Ethernet: khung MAC mở đầu bằng 56 bit 0 và 1 luân phiên, ở 10 Mbit/s mất 5,6 µs  ✅
+
+**Đáp án:** A, D. Ethernet 56 bit luân phiên, 5,6 µs; FF 8 bit luân phiên. PROFIBUS cần 33 bit rỗi; 3,5 thời gian ký tự là của Modbus RTU; ':' là của Modbus ASCII.
+
+- Trang PDF 243 (trang in 228): "Mở đầu một khung MAC là 56 bit 0 và 1 luân phiên, tức 7 byte giống nhau có giá trị 55H. ... Ở tốc độ truyền 10 Mbit/s, khoảng thời gian đồng bộ hóa là 5,6µs."
+- Trang PDF 232 (trang in 217): "việc đồng bộ hóa được thực hiện cho từng bức điện thông qua 8 bit 1 và 0 luân phiên trong ô đánh dấu mở đầu (Preamble). Trong trường hợp sử dụng thêm các bộ lặp thì độ dài ô mở đầu này có thể hơn 1 byte."
+- Trang PDF 158 (trang in 143): "Trước một khung yêu cầu (request frame) cần một thời gian rỗi tối thiểu là 33 bit phục vụ mục đích đồng bộ hóa giữa hai bên gửi và nhận."
+- Trang PDF 202 (trang in 187): "Trong chế độ RTU, một thông báo bắt đầu với một khoảng trống yên lặng tối thiểu là 3.5 thời gian ký tự."
+- Trang PDF 201 (trang in 186): "Hình 4.17: Khung thông báo Modbus chế độ ASCII — Khởi đầu 1 ký tự ':' | Địa chỉ 2 ký tự | Mã hàm 2 ký tự | Dữ liệu n ký tự | Mã LCR 2 ký tự | Kết thúc 2 ký tự CR + LF"
+
+- Sai B: ':' là ký tự khởi đầu của chế độ ASCII (D09).
+- Sai C: PROFIBUS cần 33 bit rỗi; 3,5 thời gian ký tự là của Modbus RTU (D09).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000386 · `ext-l4-36` · L4 · multiple_choice · mục 4.1.2
+
+Theo giáo trình, cấu hình nào dưới đây nằm trong giới hạn tốc độ và chiều dài được qui định? Chọn tất cả phương án đúng.
+
+- **A.** DeviceNet ở 500 kbit/s, đường trục dài 500 m
+- **B.** CAN ở 1 Mbit/s, dây dẫn dài 1000 m
+- **C.** DeviceNet ở 250 kbit/s, đường trục dài 250 m  ✅
+- **D.** PROFIBUS-DP trên RS-485 ở 1500 kbit/s, đoạn mạng dài 200 m  ✅
+
+**Đáp án:** C, D. Bảng 4.1: 1500 kbit/s cho 200 m; DeviceNet 250 kbit/s cho 250 m. CAN 1 Mbit/s chỉ tới 40 m; DeviceNet 500 kbit/s chỉ tới 100 m.
+
+- Trang PDF 152 (trang in 137): "Bảng 4.1: Tốc độ (kbit/s) 9,6/19,2/45,45/93,75 | 187.5 | 500 | 1500 | 3000/6000/12000; Chiều dài (mét) 1200 | 1000 | 400 | 200 | 100"
+- Trang PDF 189 (trang in 174): "Ba tốc độ truyền được qui định là 125 kbit/s, 250 kbit/s và 500 kbit/s, tương ứng với các chiều dài tối đa của đường trục là 500 m, 250 m và 100 m."
+- Trang PDF 178 (trang in 163): "tốc độ truyền tối đa là 1Mbit/s ở khoảng cách 40m và 50kbit/s ở khoảng cách 1000m."
+
+- Sai A: 500 m ứng với 125 kbit/s; 500 kbit/s chỉ 100 m (D13).
+- Sai B: 1 Mbit/s chỉ ở 40 m; 1000 m ứng với 50 kbit/s (D12).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000387 · `ext-l4-37` · L4 · single_choice · mục 4.5.2
+
+Theo giáo trình, hệ bus có phần chính của lớp ứng dụng tên là PMS (Peripheral Message Specification) dùng cấu trúc mạng nào, và mỗi cáp truyền RS-485 giữa hai thiết bị có bao nhiêu dây dẫn?
+
+- **A.** Đường thẳng có trở đầu cuối ở hai đầu; hai dây dẫn mang tín hiệu
+- **B.** Hình sao quanh một bộ chuyển mạch; bốn dây dẫn, hai đôi dây xoắn
+- **C.** Mạch vòng không tích cực; ba dây dẫn, kể cả một dây đất chung
+- **D.** Mạch vòng tích cực; năm dây dẫn, kể cả một dây trung hòa điện áp đất  ✅
+
+**Đáp án:** D. PMS là của INTERBUS; INTERBUS dùng mạch vòng tích cực, mỗi cáp RS-485 có năm dây.
+
+- Trang PDF 208 (trang in 193): "Phần chính của lớp ứng dụng của INTERBUS có tên là PMS (Peripheral Message Specification)."
+- Trang PDF 210 (trang in 195): "đôi dây xoắn kết hợp với chuẩn truyền dẫn RS-485 vẫn là kỹ thuật được sử dụng rộng rãi nhất. Như vậy, trên mỗi cáp truyền giữa hai thiết bị sẽ có tổng cộng năm dây dẫn, kể cả một dây trung hòa điện áp đất."
+- Trang PDF 211 (trang in 196): "Cấu trúc mạch vòng tích cực cũng cho phép định địa chỉ tự động dựa theo vị trí vật lý của một trạm trên mạch vòng."
+
+- Sai A: INTERBUS không dùng cấu trúc đường thẳng (D01).
+- Sai B: Không phải hình sao (D01).
+- Sai C: Mạch vòng của INTERBUS là tích cực, cáp năm dây (D14).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000388 · `ext-l4-38` · L4 · single_choice · mục 4.6.5
+
+Theo giáo trình, phương pháp mã hóa bit APM của AS-I là sự kết hợp giữa mã Manchester và một phương pháp khác được trình bày ở mục 2.7. Phương pháp khác đó được giáo trình xếp vào nhóm nào?
+
+- **A.** Nhóm điều chế biên độ của tín hiệu sóng mang
+- **B.** Nhóm các phương pháp điều chế vị trí xung  ✅
+- **C.** Nhóm điều chế tần số như phương pháp FSK
+- **D.** Nhóm mã hóa theo mức tín hiệu như NRZ, RZ
+
+**Đáp án:** B. APM kết hợp AFP và Manchester; AFP được xếp vào nhóm điều chế vị trí xung.
+
+- Trang PDF 224 (trang in 209): "một phương pháp mã hóa bit mới được đưa ra - phương pháp điều chế xung xoay chiều APM (Alternate Pulse Modulation). APM có thể xem như sự kết hợp giữa hai phương pháp AFP (Alternate Flanks Pulse) và mã Manchester (xem phần 2.7)."
+- Trang PDF 94 (trang in 79): "Với phương pháp xung sườn xoay chiều AFP (Alternate Flanked Pulse, xung sườn xoay chiều), mỗi sự thay đổi trạng thái logic được đánh dấu bằng một xung có cực thay đổi luân phiên (xung xoay chiều). Có thể sắp xếp AFP thuộc nhóm các phương pháp điều chế vị trí xung."
+
+- Sai A: Không phải cách giáo trình xếp AFP (D01).
+- Sai C: FSK là điều chế tần số (D01).
+- Sai D: NRZ, RZ là mã theo mức, không phải AFP (D01).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000389 · `ext-l4-39` · L4 · single_choice · mục 4.2
+
+Theo giáo trình, DeviceNet là một hệ bus được xây dựng trên cơ sở CAN. Công nghệ nền tảng đó do những hãng nào phát triển và được chuẩn hóa quốc tế trong chuẩn nào?
+
+- **A.** Bosch và Intel; ISO 11898  ✅
+- **B.** Allen-Bradley và Honeywell; ISO 11898
+- **C.** Siemens và Synergetic; IEC 61158
+- **D.** Bosch và Intel; IEC 61158
+
+**Đáp án:** A. DeviceNet xây dựng trên CAN; CAN do Bosch và Intel phát triển, chuẩn hóa trong ISO 11898.
+
+- Trang PDF 177 (trang in 162): "Trong các hệ thống bus tiêu biểu xây dựng trên cơ sở CAN như CANOpen ... DeviceNet (Allen-Bradley) và SDS (Honeywell), giao thức và các dịch vụ của lớp ứng dụng được định nghĩa cụ thể."
+- Trang PDF 176 (trang in 161): "CAN (Controller Area Network) xuất phát là một phát triển chung của hai hãng Bosch và Intel phục vụ việc nối mạng trong các phương tiện giao thông cơ giới ... sau được chuẩn hóa quốc tế trong ISO 11898."
+
+- Sai B: Allen-Bradley và Honeywell gắn với DeviceNet và SDS, không phát triển CAN (D01).
+- Sai C: Siemens, Synergetic gắn với Industrial Ethernet (D01).
+- Sai D: IEC 61158 là chuẩn của PROFIBUS, FF (D02).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000390 · `ext-l4-40` · L4 · multiple_choice · mục 2.8.4
+
+Theo giáo trình, phát biểu nào dưới đây về trở đầu cuối đúng? Chọn tất cả phương án đúng.
+
+- **A.** Để an toàn, mỗi trạm trên mạng RS-485 nên được gắn một trở đầu cuối
+- **B.** Trở đầu cuối nên chọn lớn gấp đôi trở kháng đặc trưng của cáp để giảm phản xạ
+- **C.** Trở đầu cuối dùng cho RS-485 có thể từ 100 Ω đến 120 Ω  ✅
+- **D.** PROFIBUS trên RS-485 dùng trở kết thúc dạng tin cậy với các điện trở 390 Ω - 220 Ω - 390 Ω  ✅
+
+**Đáp án:** C, D. PROFIBUS dùng fail-safe 390-220-390 Ω; RS-485 dùng 100-120 Ω. Trở đầu cuối chọn tương đương trở kháng đặc trưng; gắn ở mỗi trạm là sai lầm nghiêm trọng.
+
+- Trang PDF 152 (trang in 137): "Trở kết thúc có dạng tin cậy (fail-safe biasing) với các điện trở lần lượt là 390Ω-220Ω-390Ω."
+- Trang PDF 110 (trang in 95): "Trở đầu cuối dùng cho RS-485 có thể từ 100Ω đến 120Ω."
+- Trang PDF 100 (trang in 85): "Vì vậy, trở đầu cuối được chọn có giá trị tương đương với trở kháng đặc trưng (trở kháng sóng) của cáp truyền."
+- Trang PDF 111 (trang in 96): "Một sai lầm thường gây tác hại nghiêm trọng trong thực tế là dùng trở đầu cuối tại mỗi trạm."
+
+- Sai A: Đây là sai lầm giáo trình cảnh báo (D04).
+- Sai B: Chọn tương đương trở kháng đặc trưng (D10).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000391 · `ext-l4-41` · L4 · multiple_choice · mục 4.8.2
+
+Theo giáo trình (cách đặt ký hiệu và Bảng 4.10), phát biểu nào dưới đây về các loại Ethernet 10 Mbit/s đúng? Chọn tất cả phương án đúng.
+
+- **A.** Trong ký hiệu 10BASE5, chữ BASE chỉ phương pháp truyền tải dải cơ sở  ✅
+- **B.** 10BASE5 dùng cáp đồng trục dày, đoạn mạng tối đa 500 m, tối đa 100 trạm mỗi đoạn  ✅
+- **C.** 10BASE-T dùng đôi dây xoắn, đoạn mạng tối đa 2000 m
+- **D.** 10BASE2 dùng cáp quang, tối đa 30 trạm mỗi đoạn
+
+**Đáp án:** A, B. 10BASE5: đồng trục dày, 500 m, 100 trạm; BASE là dải cơ sở. 10BASE-T: 100 m; 2000 m là 10BASE-F. 10BASE2 dùng đồng trục mỏng.
+
+- Trang PDF 240 (trang in 225): "Ký kiệu 10BASE5 có nghĩa là tốc độ truyền tối đa là 10 Mbit/s, phương pháp truyền tải dải cơ sở và chiều dài một đoạn mạng tối đa 500 mét."
+- Trang PDF 240 (trang in 225): "Bảng 4.10: 10BASE5 | Cáp đồng trục dầy | 500 m | 100; 10BASE2 | Cáp đồng trục mỏng | 200 m | 30; 10BASE-T | Đôi dây xoắn | 100 m | 1024; 10BASE-F | Cáp quang | 2000 m | 1024"
+
+- Sai C: 10BASE-T chỉ 100 m; 2000 m là của 10BASE-F (D13).
+- Sai D: 10BASE2 dùng cáp đồng trục mỏng (D13).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000392 · `ext-l4-42` · L4 · multiple_choice · mục 5.1.2
+
+Theo giáo trình, phát biểu nào dưới đây về thiết kế, lắp đặt và đánh giá kinh tế một hệ thống mạng đúng? Chọn tất cả phương án đúng.
+
+- **A.** Giá mua hệ thống điều khiển chiếm khoảng 80% đầu tư tổng thể trong 15-20 năm
+- **B.** Người sử dụng thường quá chú trọng giá thành tổng thể mà coi nhẹ các đặc tính kỹ thuật
+- **C.** Hầu hết các lỗi truyền thông liên quan tới cáp truyền, trở đầu cuối, tiếp đất, nguồn, địa chỉ và tốc độ truyền  ✅
+- **D.** Nếu dùng nhiều nguồn cấp, chỉ tiếp đất tại một nguồn, tốt nhất gần trung tâm của mạng  ✅
+
+**Đáp án:** C, D. Tiếp đất tại một nguồn gần trung tâm; lỗi chủ yếu do cáp, trở đầu cuối, tiếp đất, nguồn, địa chỉ, tốc độ. Giá mua chỉ khoảng 20%; người dùng thường coi nhẹ giá thành tổng thể.
+
+- Trang PDF 255 (trang in 240): "Tiếp đất: Nối các đường dây trung tính của nguồn DC cũng như vỏ bọc với đất có trở kháng thấp. Nếu sử dụng nhiều nguồn cấp, chỉ sử dụng đường tiếp đất tại một nguồn, tốt nhất là gần với trung tâm của mạng."
+- Trang PDF 255 (trang in 240): "Lưu ý rằng hầu hết các lỗi truyền thông liên quan tới cáp truyền, trở đầu cuối, tiếp đất, nguồn cho mạng, địa chỉ và tốc độ truyền."
+- Trang PDF 254 (trang in 239): "Nếu so sánh tới đầu tư tổng thể cho thời gian 15-20 năm kể cả chi phí cho phát triển, lắp đặt, đưa vào vận hành và bảo trì, giá mua một hệ thống điều khiển thông thường chỉ chiếm khoảng 20%."
+- Trang PDF 260 (trang in 245): "Kinh nghiệm thực tế cho thấy, người sử dụng thường hay coi nhẹ việc hạch toán giá thành tổng thể trong khi quá tập trung vào các đặc tính kỹ thuật và giá cả trang thiết bị phần cứng."
+
+- Sai A: Chỉ khoảng 20% (D02).
+- Sai B: Đảo quan hệ: người dùng coi nhẹ giá thành tổng thể (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000393 · `ext-l4-43` · L4 · multiple_choice · mục 4.1.7
+
+Theo giáo trình, phát biểu nào dưới đây về PROFIBUS-DP đúng? Chọn tất cả phương án đúng.
+
+- **A.** DP dùng lớp ứng dụng FMS cùng lớp con LLI phía trên lớp 2
+- **B.** Ở các tốc độ 3000-12000 kbit/s, đoạn mạng RS-485 dài tối đa 100 m  ✅
+- **C.** Truyền 512 bit dữ liệu vào và 512 bit dữ liệu ra với 32 trạm ở 12 Mbit/s mất chưa tới 2 ms  ✅
+- **D.** Mỗi trạm tớ cho phép truyền tối đa 251 byte dữ liệu đầu vào
+
+**Đáp án:** B, C. 512+512 bit, 32 trạm, 12 Mbit/s dưới 2 ms; Bảng 4.1: 3-12 Mbit/s ứng với 100 m. Trạm tớ tối đa 246 byte; DP dùng DDLM, không dùng FMS.
+
+- Trang PDF 169 (trang in 154): "Thực tế, thời gian cần thiết để truyền 512 bit dữ liệu đầu vào và 512 bit dữ liệu đầu ra với 32 trạm và với tốc độ truyền 12Mbit/s nhỏ hơn 2ms."
+- Trang PDF 152 (trang in 137): "Bảng 4.1: Tốc độ (kbit/s) 9,6/19,2/45,45/93,75 | 187.5 | 500 | 1500 | 3000/6000/12000; Chiều dài (mét) 1200 | 1000 | 400 | 200 | 100"
+- Trang PDF 168 (trang in 153): "Mỗi trạm tớ cho phép truyền tối đa 246 Byte dữ liệu đầu vào và 246 Byte dữ liệu đầu ra."
+- Trang PDF 165 (trang in 150): "DP định nghĩa phía trên lớp 7 một lớp ánh xạ liên kết với lớp 2 gọi là DDLM (Direct Data Link Mapper)"
+
+- Sai A: DP dùng DDLM; FMS/LLI là của PROFIBUS-FMS (D09).
+- Sai D: 246 byte; 251 byte là của FF (D02).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000394 · `ext-l4-44` · L4 · single_choice · mục 4.2.6
+
+Theo giáo trình, thời gian hồi phục của CAN từ khi phát hiện lỗi đến khi bắt đầu gửi thông báo tiếp theo tối đa là 31 thời gian bit (nếu không có lỗi tiếp theo). Với một mạng CAN dài 1000 m chạy ở tốc độ tối đa mà giáo trình nêu cho khoảng cách này, thời gian hồi phục tối đa là bao nhiêu?
+
+- **A.** 620 µs  ✅
+- **B.** 1550 µs
+- **C.** 0,62 µs
+- **D.** 31 µs
+
+**Đáp án:** A. Ở 1000 m tốc độ tối đa 50 kbit/s, thời gian bit 20 µs; 31 × 20 = 620 µs.
+
+- Trang PDF 184 (trang in 169): "Thời gian hồi phục từ khi phát hiện lỗi đến khi bắt đầu gửi thông báo tiếp theo tối đa là 31 thời gian bit, nếu như không có lỗi xảy ra tiếp theo."
+- Trang PDF 178 (trang in 163): "tốc độ truyền tối đa là 1Mbit/s ở khoảng cách 40m và 50kbit/s ở khoảng cách 1000m."
+- Trang PDF 33 (trang in 18): "Thời gian bit hay chu kỳ bit được định nghĩa là thời gian trung bình cần thiết để chuyển một bit, hay chính bằng giá trị nghịch đảo của tốc độ truyền tải: T_B = 1/v"
+
+- Sai B: Nhân 31 với 50 thay vì thời gian bit 20 µs (D10).
+- Sai C: Sai đơn vị khi đổi thời gian bit (D03).
+- Sai D: Dùng tốc độ 1 Mbit/s của khoảng cách 40 m (D13).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000395 · `ext-l4-45` · L4 · single_choice · mục 4.1.5
+
+Theo giáo trình, bức điện token của PROFIBUS gồm ba ô SD4, DA, SA, mỗi ô dài 8 bit, và mỗi byte khi xuống lớp vật lý được truyền thành một ký tự UART dài 11 bit. Ở tốc độ 1500 kbit/s, thời gian phát một bức điện token (không tính thời gian rỗi trước khung) là bao nhiêu?
+
+- **A.** 44 µs
+- **B.** 33 µs
+- **C.** 22 µs  ✅
+- **D.** 16 µs
+
+**Đáp án:** C. 3 byte × 11 bit = 33 bit; 33 / 1.500.000 = 22 µs.
+
+- Trang PDF 157 (trang in 142): "Token: SD4 | DA | SA"
+- Trang PDF 157 (trang in 142): "Trừ ô DU, mỗi ô còn lại trong một bức điện đều có chiều dài 8 bit (tức một ký tự)"
+- Trang PDF 158 (trang in 143): "mỗi byte trong bức điện từ lớp 2 khi chuyển xuống lớp vật lý được xây dựng thành một ký tự UART dài 11 bit"
+
+- Sai A: Cộng thêm 33 bit thời gian rỗi mà đề đã loại trừ (D08).
+- Sai B: Lấy số bit làm số µs, tức tính ở 1 Mbit/s (D02).
+- Sai D: Tính 8 bit mỗi byte (D10).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000396 · `ext-l4-46` · L4 · single_choice · mục 4.7.4
+
+Theo giáo trình, mạng Foundation Fieldbus H1 có tốc độ 31,25 kbit/s và dữ liệu sử dụng tối đa trong một bức điện là 251 byte. Thời gian truyền riêng phần dữ liệu sử dụng tối đa đó (không tính các ô khác) là bao nhiêu?
+
+- **A.** 64,256 ms  ✅
+- **B.** 128,512 ms
+- **C.** 8,032 ms
+- **D.** 2,008 ms
+
+**Đáp án:** A. 251 × 8 = 2008 bit; thời gian bit 32 µs; 2008 × 32 µs = 64,256 ms.
+
+- Trang PDF 232 (trang in 217): "Dữ liệu sử dụng tối đa là 251 byte trong một bức điện."
+- Trang PDF 227 (trang in 212): "chỉ loại mạng 31,25 kbit/s - còn gọi là H1 - mới có đầy đủ các đặc tả và được chuẩn hóa trong IEC 61158."
+
+- Sai B: Nhân đôi vì nghĩ mã Manchester làm tăng số bit (D10).
+- Sai C: Quên nhân 8 bit mỗi byte (D03).
+- Sai D: Dùng tốc độ 1 Mbit/s của phiên bản dự định (D09).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000397 · `ext-l5-01` · L5 · multiple_choice · mục 4.2.5
+
+Theo giáo trình, phát biểu nào dưới đây về mức trội, mức lặn và phân xử trong CAN đúng? Chọn tất cả phương án đúng.
+
+- **A.** Mã căn cước cho biết địa chỉ trạm đích, nên chỉ trạm đó tiếp nhận thông báo
+- **B.** Chuẩn CAN không qui định rõ giá trị bit nào ứng với mức trội và mức lặn  ✅
+- **C.** Khung yêu cầu dữ liệu thắng khung dữ liệu cùng mã căn cước, vì bên yêu cầu cần dữ liệu trước
+- **D.** Nếu bit 0 ứng với mức trội, thông báo có mã căn cước nhỏ hơn có mức ưu tiên cao hơn  ✅
+
+**Đáp án:** B, D. CAN không qui định bit nào ứng với mức nào; khi 0 là trội thì căn cước nhỏ thắng. Khung dữ liệu (RTR trội) thắng khung yêu cầu; căn cước chỉ ý nghĩa dữ liệu, mỗi trạm tự lọc.
+
+- Trang PDF 178 (trang in 163): "CAN phân biệt hai trạng thái logic của tín hiệu là mức trội (dominant) và mức lặn (recessive), tuy nhiên không qui định rõ giá trị bit nào ứng với mức tín hiệu nào."
+- Trang PDF 183 (trang in 168): "Trong trường hợp thực hiện bit giá trị 0 ứng với mức trội và bit giá trị 1 ứng với mức lặn, bit 0 sẽ lấn át. Vì vậy, một thông báo có mã căn cước nhỏ nhất sẽ được tiếp tục phát. Hay nói một cách khác, thông báo nào có mã căn cước càng bé thì mức ưu tiên càng cao."
+- Trang PDF 183 (trang in 168): "Trong trường hợp xảy ra va chạm giữa một thông báo mang dữ liệu (DATA FRAME) và một thông báo yêu cầu gửi dữ liệu (REMOTE FRAME) với cùng mã căn cước, thông báo mang dữ liệu sẽ được ưu tiên."
+- Trang PDF 178 (trang in 163): "Mã căn cước không nói lên địa chỉ đích của thông báo, mà chỉ biểu diễn ý nghĩa của dữ liệu trong thông báo. Vì thế, mỗi trạm trên mạng có thể tự quyết định tiếp nhận và xử lý thông báo hay không tiếp nhận thông báo qua phương thức lọc thông báo (Message Filtering)."
+
+- Sai A: Căn cước không phải địa chỉ đích (D11).
+- Sai C: Khung dữ liệu được ưu tiên (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000398 · `ext-l5-02` · L5 · multiple_choice · mục 4.1.5
+
+Theo giáo trình, phát biểu nào dưới đây về địa chỉ trong PROFIBUS đúng? Chọn tất cả phương án đúng.
+
+- **A.** Ô địa chỉ đích DA có thể mang giá trị 127  ✅
+- **B.** Địa chỉ 0 là địa chỉ gửi đồng loạt tới mọi trạm
+- **C.** Ô địa chỉ nguồn SA có thể mang giá trị 127
+- **D.** Các trạm chỉ có thể nhận địa chỉ từ 0 đến 126, vì 127 dành cho gửi đồng loạt  ✅
+
+**Đáp án:** A, D. 127 là địa chỉ gửi đồng loạt nên trạm chỉ nhận 0-126; DA từ 0-127, SA từ 0-126. Địa chỉ 0 gửi đồng loạt là của Modbus.
+
+- Trang PDF 155 (trang in 140): "Để thực hiện theo các chế độ này, không cần phải gửi các bức điện tới từng địa chỉ mà chỉ cần gửi một bức điện duy nhất mang địa chỉ đặt trước là 127. Chính vì vậy, các trạm chỉ có thể nhận địa chỉ từ 0-126."
+- Trang PDF 157 (trang in 142): "Bảng 4.2: DA Destination Address: Địa chỉ đích (trạm nhận), từ 0-127; SA Source Address: Địa chỉ nguồn (trạm gửi), từ 0-126"
+- Trang PDF 198 (trang in 183): "Địa chỉ trạm nhận yêu cầu (0-247), trong đó 0 là địa chỉ gửi đồng loạt."
+
+- Sai B: Địa chỉ 0 gửi đồng loạt là qui ước của Modbus (D09).
+- Sai C: SA chỉ từ 0-126 (D12).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000399 · `ext-l5-03` · L5 · multiple_choice · mục 4.8.4
+
+Theo giáo trình, phát biểu nào dưới đây về chiều dài khung tối thiểu của IEEE 802.3 đúng? Chọn tất cả phương án đúng.
+
+- **A.** Khung tối thiểu tương ứng 51,2 µs ở tốc độ 10 Mbit/s  ✅
+- **B.** Chiều dài khung tối thiểu là 64 byte, không kể phần mở đầu và byte SFD  ✅
+- **C.** Nếu dữ liệu ngắn hơn 46 byte, bức điện bị loại bỏ vì vi phạm chiều dài tối thiểu
+- **D.** Con số 64 byte suy ra trực tiếp từ điều kiện CSMA/CD cho 2500 m, chưa tính bộ lặp
+
+**Đáp án:** A, B. 64 byte (51,2 µs) không kể mở đầu và SFD. Điều kiện CSMA/CD cho 2500 m chỉ đòi hơn 250 bit (32 byte); 64 byte là sau khi tính trễ qua bốn bộ lặp. Dữ liệu ngắn được lấp bằng PAD.
+
+- Trang PDF 244 (trang in 229): "chuẩn 802.3 qui định chiều dài khung tối thiểu là 64 byte (51,2µs), không kể phần mở đầu và byte SFD. Như vậy, ô dữ liệu phải có chiều dài tối thiểu là 46 byte. Trong trường hợp dữ liệu truyền ngắn hơn 46 byte, ô PAD (padding) được sử dụng để lấp đầy."
+- Trang PDF 244 (trang in 229): "để đảm bảo tốc độ truyền 10 Mbit/s và khoảng cách 2.500m thì một bức điện phải dài hơn 250 bit hay 32 byte. Xét tới cả thời gian trễ qua bốn bộ lặp, chuẩn 802.3 qui định chiều dài khung tối thiểu là 64 byte (51,2µs)"
+
+- Sai C: Ô PAD lấp đầy, không loại bỏ bức điện (D11).
+- Sai D: Điều kiện cho 2500 m chỉ cần 32 byte; 64 byte có tính trễ bốn bộ lặp (D07).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000400 · `ext-l5-04` · L5 · multiple_choice · mục 2.5.6
+
+Theo các điều kiện ràng buộc trong giáo trình, phát biểu nào dưới đây đúng? Chọn tất cả phương án đúng.
+
+- **A.** Với CSMA/CD, tăng chiều dài bức điện không giúp tăng được khoảng cách truyền cho phép
+- **B.** Với mạng Fast Ethernet 100 Mbit/s dài 100 m, một bức điện không thể ngắn hơn 100 bit  ✅
+- **C.** Với CSMA/CA, một mạng 1 Mbit/s dài đúng 100 m vẫn thỏa mãn điều kiện ràng buộc
+- **D.** Điều kiện của CSMA/CA (l·v < 100.000.000) ngặt nghèo hơn CSMA/CD nhưng không liên quan tới chiều dài tối thiểu của bức điện  ✅
+
+**Đáp án:** B, D. CSMA/CA: lv < 10^8, ngặt hơn nhưng không phụ thuộc n; ở 1 Mbit/s phải nhỏ hơn 100 m (bất đẳng thức ngặt). CSMA/CD: lv < 10^8·n nên tăng n cho phép tăng l; ví dụ 100 Mbit/s, 100 m cần n > 100 bit.
+
+- Trang PDF 81 (trang in 66): "1/v > 2T_s, với v là tốc độ truyền <=> 1/v > 2l/(0,67*300.000.000) <=> lv < 100.000.000 ... Ví dụ, với tốc độ truyền là 1Mbit/s thì chiều dài dây dẫn phải nhỏ hơn 100m."
+- Trang PDF 81 (trang in 66): "Rõ ràng, điều kiện ràng buộc ở đây tuy ngặt nghèo hơn so với ở phương pháp CSMA/CD, nhưng không liên quan tới chiều dài tối thiểu của một bức điện."
+- Trang PDF 79 (trang in 64): "Ví dụ đối với một mạng Fast Ethernet (100Mbit/s) có chiều dài 100m thì một bức điện không thể ngắn hơn 100 bit."
+- Trang PDF 79 (trang in 64): "<=> lv < 100.000.000n ... Đây chính là điều kiện ràng buộc trong việc nâng cao tốc độ và tăng chiều dài dây dẫn."
+
+- Sai A: lv < 10^8·n: tăng n thì cho phép tăng l (D04).
+- Sai C: Bất đẳng thức ngặt: chiều dài phải nhỏ hơn 100 m (D12).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000401 · `ext-l5-05` · L5 · multiple_choice · mục 2.8.4
+
+Theo giáo trình, phát biểu nào dưới đây về giới hạn của RS-485 đúng? Chọn tất cả phương án đúng.
+
+- **A.** Tốc độ tối đa có thể lên tới 10 Mbit/s, nhưng một mạng dài 1200 m không thể làm việc ở 10 MBd  ✅
+- **B.** Khoảng cách tối đa giữa trạm đầu và trạm cuối một đoạn mạng là 1200 m, không phụ thuộc số trạm  ✅
+- **C.** RS-485 qui định cụ thể loại cáp nối và bộ nối cho các trạm
+- **D.** Bên thu cần điện áp chênh lệch tối thiểu 1,5 V để xác định trạng thái logic
+
+**Đáp án:** A, B. 1200 m không phụ thuộc số trạm; 10 Mbit/s nhưng có ràng buộc tốc độ-chiều dài. RS-485 chỉ là chuẩn điện học; 1,5 V là mức tối thiểu tại đầu ra bộ kích thích, bên thu chỉ cần 200 mV.
+
+- Trang PDF 109 (trang in 94): "RS-485 cho phép khoảng cách tối đa giữa trạm đầu và trạm cuối trong một đoạn mạng là 1200m, không phụ thuộc vào số trạm tham gia. Tốc độ truyền dẫn tối đa có thể lên tới 10Mbit/s ... Tuy nhiên có sự ràng buộc giữa tốc độ truyền dẫn tối đa và độ dài dây dẫn cho phép, tức là một mạng dài 1200m không thể làm việc với tốc độ 10MBd."
+- Trang PDF 110 (trang in 95): "RS-485 không phải là một chuẩn trọn vẹn mà chỉ là một chuẩn về đặc tính điện học, vì vậy không đưa ra các qui định cho cáp nối cũng như các bộ nối."
+- Trang PDF 99 (trang in 84): "Theo chuẩn qui định thì V_OD tối thiểu phải đạt 1.5V tại đầu ra của bộ kích thích. Dọc theo đường dây dài, điện áp này sẽ bị suy giảm ... tuy nhiên bên thu chỉ cần mức 200mV để có thể xác định trạng thái logic của tín hiệu."
+
+- Sai C: RS-485 không qui định cáp và bộ nối (D08).
+- Sai D: 1,5 V là mức ở bộ kích thích; bên thu cần 200 mV (D13).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000402 · `ext-l5-06` · L5 · multiple_choice · mục 4.1
+
+Theo giáo trình, phát biểu nào dưới đây về ba biến thể PROFIBUS-FMS, -DP và -PA đúng? Chọn tất cả phương án đúng.
+
+- **A.** DP và PA dùng lớp liên kết dữ liệu khác với lớp FDL của FMS
+- **B.** FMS bỏ qua lớp 7 để tối ưu việc trao đổi dữ liệu quá trình
+- **C.** DP ra đời năm 1993, là giao thức đơn giản và nhanh hơn nhiều so với FMS  ✅
+- **D.** PA thực chất là sự mở rộng của DP xuống cấp trường cho công nghiệp chế biến  ✅
+
+**Đáp án:** C, D. DP (1993) đơn giản, nhanh hơn FMS; PA là mở rộng của DP. DP và PA mới là biến thể bỏ qua lớp 7; cả ba dùng chung FDL.
+
+- Trang PDF 149 (trang in 134): "Bước tiếp theo là sự ra đời của DP vào năm 1993 - một giao thức đơn giản và nhanh hơn nhiều so với FMS."
+- Trang PDF 150 (trang in 135): "Thực chất, PROFIBUS-PA chính là sự mở rộng của PROFIBUS-DP xuống cấp trường cho lĩnh vực công nghiệp chế biến."
+- Trang PDF 150 (trang in 135): "Tuy nhiên, PROFIBUS-DP và -PA bỏ qua cả lớp 7 nhằm tối ưu hóa việc trao đổi dữ liệu quá trình giữa cấp điều khiển với cấp chấp hành. ... Cả ba giao thức FMS, DP và PA đều có chung lớp liên kết dữ liệu (lớp FDL)."
+
+- Sai A: Cả ba dùng chung FDL (D04).
+- Sai B: DP và PA bỏ qua lớp 7, không phải FMS (D09).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000403 · `ext-l5-07` · L5 · multiple_choice · mục 2.7.3
+
+Theo giáo trình, hệ thống hoặc phương pháp nào dưới đây biểu diễn bit 1 bằng sườn xuống của tín hiệu ở giữa chu kỳ bit? Chọn tất cả phương án đúng.
+
+- **A.** Mã NRZ dùng trong CAN
+- **B.** Mã Manchester theo qui ước nêu đầu tiên trong mục 2.7.3, trước khi nhắc tới Manchester-II
+- **C.** Foundation Fieldbus H1  ✅
+- **D.** Ethernet theo IEEE 802.3  ✅
+
+**Đáp án:** C, D. 802.3 và FF H1 đều cho bit 1 là sườn xuống, bit 0 là sườn lên (giống Manchester-II). Cách mô tả đầu tiên dùng sườn lên cho bit 1; NRZ mã hóa theo mức.
+
+- Trang PDF 242 (trang in 227): "Bit 0 tương ứng với sườn lên và bit 1 ứng với sườn xuống của xung ở giữa một chu kỳ bit."
+- Trang PDF 230 (trang in 215): "Bit 1 ứng với sườn xuống và bit 0 ứng với sườn lên của tín hiệu ở giữa một chu kỳ bit."
+- Trang PDF 94 (trang in 79): "Bit 1 được mã hóa bằng sườn lên, bit 0 bằng sườn xuống của xung ở giữa chu kỳ bit T, hoặc ngược lại (Manchester-II)."
+- Trang PDF 93 (trang in 78): "NRZ: 1 ứng với mức tín hiệu cao, 0 với mức thấp trong suốt chu kỳ bit"
+
+- Sai A: NRZ dùng mức tín hiệu, không dùng sườn (D01).
+- Sai B: Cách này dùng sườn lên cho bit 1 (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000404 · `ext-l5-08` · L5 · multiple_choice · mục 4.2.7
+
+Theo giáo trình, phát biểu nào dưới đây về nhồi bit và cờ lỗi trong CAN đúng? Chọn tất cả phương án đúng.
+
+- **A.** Nhồi bit không được thực hiện với khung lỗi và khung quá tải  ✅
+- **B.** Cờ lỗi chủ động gồm sáu bit lặn liền nhau
+- **C.** Khi năm bit liên tục giống nhau, bộ phát tự động bổ sung một bit nghịch đảo vào cuối  ✅
+- **D.** Giáo trình coi nhồi bit là một phương pháp bảo toàn dữ liệu độc lập, tương đương CRC
+
+**Đáp án:** A, C. Nhồi một bit nghịch đảo sau năm bit giống nhau; không áp dụng cho khung lỗi, quá tải. Nhồi bit thường không được coi là phương pháp bảo toàn dữ liệu độc lập; cờ lỗi chủ động là sáu bit trội.
+
+- Trang PDF 185 (trang in 170): "Khi năm bit liên tục giống nhau, bộ phát sẽ tự động bổ sung một bit nghịch đảo vào cuối."
+- Trang PDF 185 (trang in 170): "Việc nhồi bit không được thực hiện với các phần còn lại của khung dữ liệu và khung yêu cầu dữ liệu, cũng như với các khung lỗi và khung quá tải."
+- Trang PDF 90 (trang in 75): "Nhồi bit (bit stuffing) thường không được coi như một phương pháp bảo toàn dữ liệu độc lập, mà thường được sử dụng với mục đích chính là tạo một dãy bit thuận lợi cho việc đóng gói dữ liệu và mã hóa bit."
+- Trang PDF 181 (trang in 166): "Dạng cờ lỗi chủ động bao gồm sáu bit trội liền nhau. Dạng cờ lỗi bị động bao gồm sáu bit lặn liền nhau, trừ trường hợp nó bị ghi đè lên bởi các bit trội từ các trạm khác."
+
+- Sai B: Sáu bit lặn là cờ lỗi bị động (D09).
+- Sai D: Nhồi bit thường không được coi là phương pháp độc lập (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000405 · `ext-l5-09` · L5 · multiple_choice · mục 4.1.7
+
+Theo giáo trình, phát biểu nào dưới đây về hoạt động của PROFIBUS-DP đúng? Chọn tất cả phương án đúng.
+
+- **A.** Sau lệnh SYNC, đầu ra của các trạm tớ trong nhóm được giữ nguyên cho tới khi nhận lệnh SYNC tiếp theo  ✅
+- **B.** Qua DDLM_Read và DDLM_Write, mỗi khe cắm cho phép truy nhập tối đa 512 tập dữ liệu
+- **C.** Nếu tham số đó không được đặt, trạm chủ dừng mọi trao đổi dữ liệu khi một trạm tớ có sự cố
+- **D.** Trạm chủ chỉ đặt đầu ra các trạm tớ về trạng thái an toàn và chuyển về CLEAR khi một trạm tớ có sự cố nếu tham số tương ứng được chọn đặt  ✅
+
+**Đáp án:** A, D. Chuyển CLEAR chỉ khi tham số được đặt, nếu không trạm chủ giữ OPERATE; SYNC giữ đầu ra tới lệnh SYNC sau. Mỗi khe cắm tối đa 256 tập dữ liệu.
+
+- Trang PDF 168 (trang in 153): "Nếu tham số này được chọn đặt, trạm chủ sẽ đặt đầu ra cho tất cả các trạm tớ của nó về trạng thái an toàn trong trường hợp một trạm tớ có sự cố, sau đó trạm chủ sẽ tự chuyển về trạng thái CLEAR. Nếu tham số này không được đặt, trạm chủ sẽ vẫn tiếp tục giữ ở trạng thái OPERATE."
+- Trang PDF 170 (trang in 155): "Lệnh SYNC: Đưa một nhóm trạm tớ về chế độ đồng bộ hóa đầu ra. Ở chế độ này, đầu ra của tất cả các trạm tớ trong nhóm được giữ nguyên ở trạng thái hiện tại cho tới khi nhận được lệnh SYNC tiếp theo."
+- Trang PDF 170 (trang in 155): "PROFIBUS-DP cung cấp các dịch vụ không tuần hoàn là DDLM_Read và DDLM_Write. ... Mỗi khe cắm cho phép truy nhập tối đa là 256 tập dữ liệu."
+
+- Sai B: Tối đa 256 tập dữ liệu (D02).
+- Sai C: Trạm chủ vẫn giữ trạng thái OPERATE (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000406 · `ext-l5-10` · L5 · multiple_choice · mục 4.1.7
+
+Theo giáo trình, chức năng nào dưới đây chỉ được bổ sung từ phiên bản DP-V2, không có trong DP-V0? Chọn tất cả phương án đúng.
+
+- **A.** Chế độ giao tiếp đẳng thời  ✅
+- **B.** Trao đổi dữ liệu giữa các trạm tớ theo cơ chế chào hàng/đặt hàng (publisher/subscriber)  ✅
+- **C.** Hỗ trợ đặt cấu hình với tập tin GSD
+- **D.** Chẩn đoán trạm, module và kênh
+
+**Đáp án:** A, B. Publisher/subscriber và đẳng thời thuộc DP-V2; chẩn đoán và GSD là chức năng cơ sở của DP-V0.
+
+- Trang PDF 166 (trang in 151): "Phiên bản DP-V2 mở rộng DP-V1 với các chức năng sau đây: Trao đổi dữ liệu giữa các trạm tớ theo cơ chế chào hàng/đặt hàng (publisher/subscriber); Chế độ giao tiếp đẳng thời; Đồng bộ hóa đồng hồ và đóng dấu thời gian; Hỗ trợ giao tiếp qua giao thức HART; Truyền nạp các vùng nhớ lên và xuống; Khả năng dự phòng."
+- Trang PDF 166 (trang in 151): "Phiên bản DP-V0 qui định các chức năng DP cơ sở, bao gồm: Trao đổi dữ liệu tuần hoàn; Chẩn đoán trạm, module và kênh; Hỗ trợ đặt cấu hình với tập tin GSD."
+
+- Sai C: Có từ DP-V0 (D09).
+- Sai D: Có từ DP-V0 (D09).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000407 · `ext-l5-11` · L5 · multiple_choice · mục 2.8
+
+Theo giáo trình, phát biểu nào dưới đây về tên gọi và phiên bản các chuẩn EIA/TIA đúng? Chọn tất cả phương án đúng.
+
+- **A.** EIA/TIA-422-B là một chuẩn chỉ định nghĩa các thông số về mặt điện học  ✅
+- **B.** EIA/TIA-485-A chỉ phiên bản chỉnh lý lần thứ nhất của RS-485  ✅
+- **C.** Chữ cái cuối tên chuẩn chỉ phạm vi ứng dụng, ví dụ F là dành cho cáp quang
+- **D.** EIA/TIA-232-E chỉ phiên bản chỉnh lý lần thứ năm của RS-232  ✅
+
+**Đáp án:** A, B, D. Chữ cái cuối chỉ phiên bản chỉnh lý: E là lần thứ năm, A là lần thứ nhất. EIA/TIA-422-B thuộc nhóm chuẩn riêng về điện học.
+
+- Trang PDF 96 (trang in 81): "Chú ý rằng, chữ cái ở cuối mỗi tên chuẩn ký hiệu phiên bản chỉnh lý, bổ sung. Ví dụ, EIA/TIA-232-E chỉ phiên bản chỉnh lý lần thứ năm của RS-232, EIA/TIA-485-A chỉ phiên bản chỉnh lý lần thứ nhất của RS-485."
+- Trang PDF 96 (trang in 81): "Các chuẩn riêng về điện học (Electrical Only Standards), ví dụ EIA/TIA-232-F phần 2, EIA/TIA-422-B và EIA/TIA-485-A, chỉ định nghĩa các thông số về mặt điện học"
+
+- Sai C: Chữ cái cuối chỉ phiên bản chỉnh lý (D11).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000408 · `ext-l5-12` · L5 · multiple_choice · mục 4.5.4
+
+Theo giáo trình, phát biểu nào dưới đây về phát hiện lỗi và an toàn trong INTERBUS đúng? Chọn tất cả phương án đúng.
+
+- **A.** Một lỗi xảy ra trong cấu trúc mạch vòng được hai trạm kế cận phát hiện  ✅
+- **B.** Vì mỗi thiết bị là một bộ lặp nên tổng số trạm không bị hạn chế
+- **C.** Nếu thời gian rỗi của đường truyền lớn hơn 20 ms, các thiết bị tự chuyển về trạng thái an toàn qui định sẵn  ✅
+- **D.** Mỗi ký tự 8 bit của khung lớp 2 được bổ sung 3 bit như một ký tự UART thông thường
+
+**Đáp án:** A, C. Lỗi được hai trạm kế cận phát hiện; rỗi quá 20 ms thì chuyển về trạng thái an toàn. Mỗi ký tự được bổ sung 5 bit; tổng số trạm hạn chế ở 256.
+
+- Trang PDF 211 (trang in 196): "Thứ hai, khả năng tự chẩn đoán hệ thống tốt hơn rất nhiều so với cấu trúc đường thẳng. ... một lỗi xảy ra trong cấu trúc mạch vòng sẽ được hai trạm kế cận phát hiện."
+- Trang PDF 215 (trang in 200): "Nếu thời gian rỗi của đường truyền lớn hơn 20ms, tất cả các trạm sẽ coi như hệ thống bị lỗi. Trong trường hợp đó, các thiết bị sẽ tự chuyển về một trạng thái an toàn qui định sẵn."
+- Trang PDF 214 (trang in 199): "Khung giao thức ở lớp 2 được chia thành các ký tự 8 bit, kể cả từ loopback và các ô CRC, CNTR. Mỗi ký tự được bổ sung 5 bit, bao gồm các bit khởi đầu và kết thúc cũng như các thông tin bổ trợ khác"
+- Trang PDF 211 (trang in 196): "Với tốc độ truyền là 500 kbit/s, khoảng cách tối đa giữa hai thiết bị là 400 m. ... tổng số trạm được hạn chế ở con số 256."
+
+- Sai B: Tổng số trạm hạn chế ở 256 (D08).
+- Sai D: Mỗi ký tự được bổ sung 5 bit (D02).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000409 · `ext-l5-13` · L5 · multiple_choice · mục 4.7.2
+
+Theo giáo trình, cấu hình nào dưới đây nằm trong giới hạn cho phép? Chọn tất cả phương án đúng.
+
+- **A.** Một đoạn Foundation Fieldbus H1 có 12 trạm, dùng đường nhánh (spur) dài 120 m  ✅
+- **B.** Một mạng AS-I có 31 trạm tớ, mỗi trạm tớ ghép nối 4 thiết bị  ✅
+- **C.** Một đoạn Foundation Fieldbus H1 có 25 trạm, dùng đường nhánh dài 120 m
+- **D.** Một mạng PROFIBUS RS-485 gồm 10 đoạn, mỗi đoạn 32 trạm, tổng cộng 320 trạm
+
+**Đáp án:** A, B. 1-12 trạm cho phép spur 120 m; AS-I tối đa 31 trạm tớ × 4 = 124 thiết bị. Từ 25 trạm, spur chỉ 1 m; PROFIBUS tổng tối đa 126 trạm.
+
+- Trang PDF 229 (trang in 214): "Trong cấu trúc đường trục/đường nhánh, đường nhánh (được gọi là spur) có thể có chiều dài từ 1-120 mét, tùy theo số lượng thiết bị tham gia. Ví dụ, với số trạm từ 1-12 thì chiều dài đường nhánh có thể là 120 mét,"
+- Trang PDF 230 (trang in 215): "nhưng với số trạm từ 25 trở lên đường nhánh chỉ được phép dài tối đa 1 mét."
+- Trang PDF 221 (trang in 206): "Số trạm tớ tối đa trong một mạng là 31, tương ứng với tối đa 124 thiết bị (mỗi trạm tớ ghép nối được tối đa 4 thiết bị)."
+- Trang PDF 152 (trang in 137): "Số lượng tối đa các trạm trong mỗi đoạn mạng là 32. Có thể dùng tối đa 9 bộ lặp tức 10 đoạn mạng. Tổng số trạm tối đa trong một mạng là 126."
+
+- Sai C: Từ 25 trạm trở lên spur tối đa 1 m (D12).
+- Sai D: Tổng số trạm tối đa 126, không nhân 10 × 32 (D10).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000410 · `ext-l5-14` · L5 · single_choice · mục 4.2.5
+
+Theo nguyên tắc phân xử của CAN trong giáo trình (bit 0 ứng với mức trội), bốn trạm cùng bắt đầu phát một lúc. Bức điện nào được tiếp tục phát?
+
+- **A.** Khung dữ liệu có mã căn cước 65AH
+- **B.** Khung dữ liệu có mã căn cước 700H
+- **C.** Khung yêu cầu dữ liệu có mã căn cước 658H
+- **D.** Khung dữ liệu có mã căn cước 658H  ✅
+
+**Đáp án:** D. Căn cước nhỏ nhất (658H) thắng; giữa khung dữ liệu và khung yêu cầu cùng căn cước thì khung dữ liệu được ưu tiên (bit RTR trội).
+
+- Trang PDF 183 (trang in 168): "Trong trường hợp thực hiện bit giá trị 0 ứng với mức trội và bit giá trị 1 ứng với mức lặn, bit 0 sẽ lấn át. Vì vậy, một thông báo có mã căn cước nhỏ nhất sẽ được tiếp tục phát."
+- Trang PDF 183 (trang in 168): "Trong trường hợp xảy ra va chạm giữa một thông báo mang dữ liệu (DATA FRAME) và một thông báo yêu cầu gửi dữ liệu (REMOTE FRAME) với cùng mã căn cước, thông báo mang dữ liệu sẽ được ưu tiên."
+
+- Sai A: 65AH lớn hơn 658H (D12).
+- Sai B: Căn cước lớn nhất, ưu tiên thấp nhất (D04).
+- Sai C: Cùng căn cước nhưng khung yêu cầu thua khung dữ liệu (D11).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000411 · `ext-l5-15` · L5 · multiple_choice · mục 4.7.4
+
+Theo giáo trình, hệ nào dưới đây cho phép phần dữ liệu sử dụng trong một bức điện (khung) dài hơn 250 byte? Chọn tất cả phương án đúng.
+
+- **A.** Foundation Fieldbus H1  ✅
+- **B.** CAN (khung dữ liệu)
+- **C.** INTERBUS (khung giao thức lớp 2)  ✅
+- **D.** Ethernet theo IEEE 802.3  ✅
+
+**Đáp án:** A, C, D. Ethernet tới 1500 byte, INTERBUS tới 512 byte, FF tới 251 byte (vượt 250). CAN tối đa 64 bit, tức 8 byte.
+
+- Trang PDF 243 (trang in 228): "Hình 4.43: Cấu trúc khung MAC theo IEEE 802.3/Ethernet — Mở đầu 7 byte | SFD 1 byte | Địa chỉ đích 2/6 byte | Địa chỉ nguồn 2/6 byte | Độ dài/Kiểu gói 2 byte | Dữ liệu 46-1500 byte | PAD | FCS 4 byte"
+- Trang PDF 214 (trang in 199): "Hình 4.24: Cấu trúc khung giao thức INTERBUS (lớp 2) — Loopback 2 Byte | Dữ liệu sử dụng 0-512 Byte | CRC 2 Byte | CNTR 2 Byte"
+- Trang PDF 232 (trang in 217): "Dữ liệu sử dụng tối đa là 251 byte trong một bức điện."
+- Trang PDF 180 (trang in 165): "Hình 4.11: Cấu trúc khung dữ liệu ở CAN — Số bit: 1 | 12 hoặc 32 | 6 | 0..64 | 15 | 1 | 1 | 1 | 7 (Khởi đầu khung, Phân xử, Điều khiển, Dữ liệu, Kiểm soát lỗi CRC 15 bit + 1 bit delimiter, Xác nhận ACK 1 bit slot + 1 bit delimiter, Kết thúc khung)"
+
+- Sai B: CAN tối đa 64 bit = 8 byte; nhầm bit với byte (D03).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000412 · `ext-l5-16` · L5 · multiple_choice · mục 3.5
+
+Theo giáo trình, phát biểu nào dưới đây về bộ chia (hub) và bộ chuyển mạch (switch) đúng? Chọn tất cả phương án đúng.
+
+- **A.** Bộ chuyển mạch chỉ chuyển thông tin tới cổng tương ứng với trạm đích, nhờ vậy hạn chế xung đột  ✅
+- **B.** Bộ chia đóng vai trò chủ động, kiểm soát toàn bộ các hoạt động giao tiếp trong mạng
+- **C.** Mục đích chính của bộ chuyển mạch trong Ethernet là nâng tốc độ bit trên từng cổng
+- **D.** Bộ chia chỉ phân chia và chuyển tiếp thông tin từ một cổng sang tất cả các cổng còn lại  ✅
+
+**Đáp án:** A, D. Switch chỉ chuyển tới cổng đích, hạn chế xung đột; hub chuyển tiếp ra mọi cổng. Vai trò chủ động là của switch; mục đích dùng switch là phân vùng xung đột.
+
+- Trang PDF 147 (trang in 132): "Giống như một ổ chia điện, bộ chia chỉ có chức năng đơn thuần là phân chia và chuyển tiếp thông tin từ một cổng sang tất cả các cổng còn lại. ... Khác với một bộ chia, một bộ chuyển mạch đóng vai trò chủ động, kiểm soát toàn bộ các hoạt động giao tiếp trong mạng. Thông tin từ một trạm gửi tới một trạm khác không được chuyển tới các cổng khác ngoài cổng tương ứng với trạm đích. ... Cơ chế này giúp cho hạn chế xung đột trên đường truyền"
+- Trang PDF 247 (trang in 232): "Mục đích của việc sử dụng các bộ chuyển mạch là để phân vùng xung đột và vì thế hạn chế xung đột."
+
+- Sai B: Vai trò chủ động là của bộ chuyển mạch (D04).
+- Sai C: Mục đích là phân vùng xung đột (D11).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000413 · `ext-l5-17` · L5 · multiple_choice · mục 2.8.2
+
+Theo qui định mức điện áp của RS-232 trong giáo trình, phát biểu nào dưới đây đúng? Chọn tất cả phương án đúng.
+
+- **A.** RS-232 dùng truyền dẫn chênh lệch đối xứng giữa hai dây
+- **B.** Điện áp +2 V nằm trong phạm vi không được định nghĩa  ✅
+- **C.** Điện áp +5 V ứng với giá trị logic 1
+- **D.** Điện áp −5 V ứng với giá trị logic 1  ✅
+
+**Đáp án:** B, D. 3 V đến 15 V là logic 0; −15 V đến −3 V là logic 1; −3 V tới 3 V không được định nghĩa. RS-232 truyền không đối xứng.
+
+- Trang PDF 101 (trang in 86): "Khoảng từ 3V đến 15V ứng với giá trị logic 0, khoảng từ -15V đến -3V ứng với giá trị logic 1 ... từ -3V tới 3V là phạm vi không được định nghĩa"
+- Trang PDF 101 (trang in 86): "RS-232 sử dụng phương thức truyền không đối xứng ... Đa số các hệ thống hiện nay chỉ hỗ trợ tới tốc độ 19.2kBd (chiều dài cho phép 30-50m)."
+
+- Sai A: RS-232 truyền không đối xứng; chênh lệch đối xứng là RS-422/485 (D01).
+- Sai C: +5 V ứng với logic 0 (D04).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000414 · `ext-l5-18` · L5 · multiple_choice · mục 4.4.3
+
+Theo giáo trình, phát biểu nào dưới đây về khoảng trống thời gian trong Modbus chuẩn đúng? Chọn tất cả phương án đúng.
+
+- **A.** Ở chế độ ASCII, cho phép khoảng trống tối đa một giây giữa hai ký tự mà không gây lỗi  ✅
+- **B.** Ở chế độ RTU, khoảng yên lặng 2 thời gian ký tự giữa hai ký tự của cùng khung vẫn hợp lệ vì nhỏ hơn 3,5
+- **C.** Ở chế độ RTU, một thông báo bắt đầu với khoảng yên lặng tối thiểu 3,5 thời gian ký tự  ✅
+- **D.** Ở chế độ RTU, khoảng yên lặng hơn 1,5 thời gian ký tự xuất hiện trước khi truyền xong khung làm thiết bị nhận hủy thông báo  ✅
+
+**Đáp án:** A, C, D. RTU: mở đầu bằng ≥3,5 thời gian ký tự; khoảng trống >1,5 trong khung làm hủy thông báo. ASCII cho phép trống tối đa 1 giây. 2 thời gian ký tự > 1,5 nên không hợp lệ.
+
+- Trang PDF 202 (trang in 187): "Trong chế độ RTU, một thông báo bắt đầu với một khoảng trống yên lặng tối thiểu là 3.5 thời gian ký tự. ... Nếu một khoảng trống yên lặng lớn hơn 1.5 thời gian ký tự xuất hiện trước khi truyền xong toàn bộ khung, thiết bị nhận sẽ hủy bỏ thông báo chưa đầy đủ đó"
+- Trang PDF 200 (trang in 185): "Ưu điểm của chế độ truyền này là nó cho phép một khoảng thời gian trống tối đa một giây giữa hai ký tự mà không gây ra lỗi."
+
+- Sai B: So nhầm với ngưỡng 3,5 của khoảng mở đầu; trong khung ngưỡng là 1,5 (D12).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000415 · `ext-l5-19` · L5 · multiple_choice · mục 2.8.5
+
+Theo giáo trình, phát biểu nào dưới đây về đoạn mạng MBP (IEC 1158-2) đúng? Chọn tất cả phương án đúng.
+
+- **A.** Trong khu vực nguy hiểm vẫn ghép nối được đủ 32 thiết bị trường như ở khu vực thường
+- **B.** Có thể thêm bộ nguồn thứ hai trong cùng đoạn để tăng số thiết bị trường
+- **C.** Ở trạng thái bình thường, mỗi thiết bị trường tiêu hao một dòng cơ sở cố định không nhỏ hơn 10 mA  ✅
+- **D.** Một đoạn mạng chỉ được phép có một bộ nguồn cung cấp điện  ✅
+
+**Đáp án:** C, D. Mỗi đoạn một bộ nguồn; dòng cơ sở ≥ 10 mA. Trong khu vực nguy hiểm, công suất nguồn hạn chế nên thường chỉ 8-10 thiết bị.
+
+- Trang PDF 113 (trang in 98): "Một đoạn mạng chỉ được phép có một bộ nguồn cung cấp điện; Trong trạng thái bình thường, mỗi thiết bị trường tiêu hao một dòng cơ sở cố định (≥ 10mA); Mỗi thiết bị trường hoạt động như một bộ tiêu hao dòng bị động; Mỗi đầu dây được kết thúc bằng một trở đầu cuối bị động."
+- Trang PDF 153 (trang in 138): "Số lượng trạm tối đa trong một đoạn là 32, tuy nhiên số lượng thực tế phụ thuộc vào công suất bộ nạp nguồn bus. Trong khu vực nguy hiểm, công suất bộ nạp nguồn bị"
+- Trang PDF 154 (trang in 139): "hạn chế, vì thế số lượng thiết bị trường có thể ghép nối tối đa thông thường là 8-10."
+
+- Sai A: Khu vực nguy hiểm thường chỉ 8-10 thiết bị (D12).
+- Sai B: Mỗi đoạn chỉ một bộ nguồn (D08).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000416 · `ext-l5-20` · L5 · multiple_choice · mục 2.4.5
+
+Theo giáo trình, phát biểu nào dưới đây về các giao thức trong mô hình TCP/IP đúng? Chọn tất cả phương án đúng.
+
+- **A.** ICMP thuộc lớp vận chuyển, ngang lớp 4 của OSI
+- **B.** SNMP là một ví dụ tiêu biểu sử dụng UDP  ✅
+- **C.** UDP cung cấp dịch vụ không có nối, không đảm bảo đến đích và trình tự, nhưng đơn giản và hiệu suất  ✅
+- **D.** UDP cung cấp dịch vụ có nối, đảm bảo trình tự đến đích như TCP
+
+**Đáp án:** B, C. UDP không có nối, đơn giản, ví dụ SNMP. ICMP thuộc lớp Internet, ngang lớp mạng OSI.
+
+- Trang PDF 64 (trang in 49): "Khác với TCP, UDP cung cấp dịch vụ không có nối cho việc gửi dữ liệu mà không đảm bảo tuyệt đối đến đích, không đảm bảo trình tự đến đích của các gói dữ liệu. Tuy nhiên, UDP lại đơn giản và hiệu suất ... một ví dụ tiêu biểu là giao thức SNMP."
+- Trang PDF 64 (trang in 49): "Hình 2.18: So sánh TCP/IP với OSI — Lớp Internet: ICMP, IP, ARP, RARP, đặt ngang Lớp mạng của OSI"
+
+- Sai A: ICMP thuộc lớp Internet, ngang lớp mạng (D06).
+- Sai D: Đó là đặc điểm của TCP (D01).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000417 · `ext-l5-21` · L5 · single_choice · mục 2.5.5
+
+Một mạng Fast Ethernet 100 Mbit/s dùng cáp UTP hạng 5, có 12 trạm nối qua một bộ chia, chiều dài đường truyền 200 m. Theo điều kiện ràng buộc của CSMA/CD trong giáo trình (l·v < 100.000.000·n), một bức điện phải dài hơn bao nhiêu bit?
+
+- **A.** Hơn 100 bit
+- **B.** Hơn 400 bit
+- **C.** Hơn 200 bit  ✅
+- **D.** Hơn 2400 bit
+
+**Đáp án:** C. n > l·v / 10^8 = 200 × 10^8 / 10^8 = 200 bit. Số trạm và loại cáp không tham gia công thức.
+
+- Trang PDF 79 (trang in 64): "(Chiều dài bức điện n / Tốc độ truyền v) > 2T_s <=> n/v > 2l/(0,66*300.000.000) ... <=> lv < 100.000.000n"
+- Trang PDF 79 (trang in 64): "Ví dụ đối với một mạng Fast Ethernet (100Mbit/s) có chiều dài 100m thì một bức điện không thể ngắn hơn 100 bit."
+
+- Sai A: Lấy nguyên ví dụ 100 m của sách, bỏ qua chiều dài 200 m (D11).
+- Sai B: Nhân đôi lần nữa cho khứ hồi, trong khi công thức đã tính 2T_s (D10).
+- Sai D: Nhân thêm số trạm, là thông tin thừa (D10).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000418 · `ext-l5-22` · L4 · single_choice · mục 4.4.3
+
+Theo giáo trình, trạm chủ Modbus gửi yêu cầu Read Holding Registers tới một trạm tớ và trạm tớ gặp lỗi khi xử lý. Mã hàm trong thông báo đáp ứng sẽ là bao nhiêu?
+
+- **A.** 80H
+- **B.** 83H  ✅
+- **C.** FCH
+- **D.** 03H
+
+**Đáp án:** B. Bảng 4.8: Read Holding Registers có mã 03. Khi lỗi, mã hàm trả lại là mã yêu cầu với bit cao nhất đặt bằng 1: 0000 0011 → 1000 0011 = 83H.
+
+- Trang PDF 204 (trang in 189): "Bảng 4.8: 03 | Read Holding Registers"
+- Trang PDF 203 (trang in 188): "Trong trường hợp xảy ra lỗi, mã hàm trả lại sẽ là mã hàm trong yêu cầu với bit cao nhất được đặt bằng 1 và phần dữ liệu sẽ chứa thông tin chi tiết về lỗi đã xảy ra."
+
+- Sai A: Chỉ lấy bit cao nhất, mất phần mã hàm (D10).
+- Sai C: Đảo toàn bộ các bit thay vì chỉ đặt bit cao nhất (D10).
+- Sai D: Giữ nguyên mã hàm như khi không có lỗi (D07).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000419 · `ext-l5-23` · L5 · single_choice · mục 2.6.2
+
+Giáo trình nêu ví dụ dùng parity chẵn: dãy bit nguyên bản 1001101 được gửi đi thành 10011010. Theo qui tắc trong giáo trình, nếu đổi sang parity lẻ thì dãy bit gửi đi cho cùng dãy nguyên bản là gì?
+
+- **A.** 01100101
+- **B.** 10011011  ✅
+- **C.** 11001101
+- **D.** 10011010
+
+**Đáp án:** B. 1001101 có bốn bit 1 (chẵn). Parity lẻ: P = 0 khi tổng số bit 1 là lẻ, ở đây tổng chẵn nên P = 1; ghép vào cuối như ví dụ: 10011011.
+
+- Trang PDF 85 (trang in 70): "Nếu chọn parity chẵn, thì p bằng 0 khi tổng số bit 1 là chẵn. ... Ví dụ dùng parity chẵn: Dãy bit nguyên bản: 1001101; Dãy bit gửi đi: 10011010"
+- Trang PDF 52 (trang in 37): "Nếu chọn parity chẵn, thì P bằng 0 khi tổng số bit 1 là chẵn. Nếu chọn parity lẻ, thì P bằng 0 khi tổng số bit 1 là lẻ."
+
+- Sai A: Đảo toàn bộ dãy bit (D10).
+- Sai C: Đặt bit P ở đầu thay vì cuối như ví dụ (D05).
+- Sai D: Kết quả của parity chẵn trong ví dụ (D11).
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000420 · `ext-l5-24` · L5 · true_false · mục 2.5.1
+
+Theo giáo trình, vì độ rung (jitter) là thông số quan trọng để đánh giá tính năng thời gian thực của Foundation Fieldbus H1, nên chu kỳ bus cũng là khái niệm then chốt khi đánh giá hệ này. Phát biểu này đúng hay sai?
+
+- **A.** Đúng
+- **B.** Sai  ✅
+
+**Đáp án:** B. Ở FF H1 khái niệm chu kỳ bus không có ý nghĩa vì giao tiếp tuần hoàn được phân tán theo lịch trình; khi đó độ rung là thông số quan trọng.
+
+- Trang PDF 70 (trang in 55): "Trong một số hệ bus, ví dụ Foundation Fieldbus H1, khái niệm chu kỳ bus không có ý nghĩa bởi các hoạt động giao tiếp tuần hoàn theo chu kỳ được phân tán và thực hiện theo một lịch trình thời gian (schedule). Khi đó, độ rung là một thông số quan trọng để đánh giá tính năng thời gian thực."
+
+- Sai A: Chu kỳ bus không có ý nghĩa ở FF H1.
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000421 · `ext-l5-25` · L5 · true_false · mục 3.4
+
+Theo giáo trình, đối chiếu với mô hình OSI, cầu nối (bridge) làm việc trên cơ sở lớp con MAC, tức phần dưới của lớp liên kết dữ liệu. Phát biểu này đúng hay sai?
+
+- **A.** Đúng
+- **B.** Sai  ✅
+
+**Đáp án:** B. Cầu nối làm việc trên cơ sở lớp LLC, phần trên của lớp 2.
+
+- Trang PDF 143 (trang in 128): "Đối chiếu với mô hình OSI thì một cầu nối làm việc trên cơ sở lớp LLC, tức phần trên của lớp 2."
+
+- Sai A: Nhầm LLC với MAC.
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000422 · `ext-l5-26` · L5 · true_false · mục 3.2.4
+
+Theo giáo trình, một thiết bị vào/ra phân tán khác một PLC ở chỗ nó không có module giao diện mạng mà dùng trực tiếp CPU để xử lý giao thức. Phát biểu này đúng hay sai?
+
+- **A.** Đúng
+- **B.** Sai  ✅
+
+**Đáp án:** B. Ngược lại: vào/ra phân tán không có CPU, thay vào đó được tích hợp vi mạch giao diện mạng và phần mềm xử lý giao thức.
+
+- Trang PDF 135 (trang in 120): "Thực ra, một thiết bị vào/ra phân tán chỉ khác với một PLC ở chỗ nó không có bộ xử lý trung tâm (CPU). Thay vào đó, nó được tích hợp các vi mạch giao diện mạng cũng như phần mềm xử lý giao thức."
+
+- Sai A: Đảo vai trò CPU và giao diện mạng.
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000423 · `ext-l5-27` · L5 · true_false · mục 4.3
+
+Theo giáo trình, DeviceNet ở tốc độ 500 kbit/s cho phép đường trục dài tối đa 200 m, đúng bằng giới hạn suy ra từ điều kiện ràng buộc l·v < 100.000.000 của CSMA/CA. Phát biểu này đúng hay sai?
+
+- **A.** Đúng
+- **B.** Sai  ✅
+
+**Đáp án:** B. DeviceNet ở 500 kbit/s chỉ cho đường trục tối đa 100 m, dù điều kiện l·v < 10^8 cho phép tới dưới 200 m.
+
+- Trang PDF 189 (trang in 174): "Ba tốc độ truyền được qui định là 125 kbit/s, 250 kbit/s và 500 kbit/s, tương ứng với các chiều dài tối đa của đường trục là 500 m, 250 m và 100 m."
+- Trang PDF 81 (trang in 66): "1/v > 2T_s, với v là tốc độ truyền <=> 1/v > 2l/(0,67*300.000.000) <=> lv < 100.000.000 ... Ví dụ, với tốc độ truyền là 1Mbit/s thì chiều dài dây dẫn phải nhỏ hơn 100m."
+
+- Sai A: Qui định của DeviceNet là 100 m ở 500 kbit/s.
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000424 · `ext-l5-28` · L5 · true_false · mục 4.8.5
+
+Theo thuật toán BEB trong giáo trình, sau lần xung đột thứ 12, số khe thời gian chờ được chọn ngẫu nhiên trong khoảng từ 0 tới 4095. Phát biểu này đúng hay sai?
+
+- **A.** Đúng
+- **B.** Sai  ✅
+
+**Đáp án:** B. Sau mười lần xung đột, số khe chờ tối đa được giữ ở 1023, nên lần thứ 12 vẫn là 0 tới 1023.
+
+- Trang PDF 245 (trang in 230): "Sau lần xung đột thứ i, số khe thời gian chọn ngẫu nhiên nằm trong khoảng từ 0 tới 2^i -1. Tuy nhiên, sau mười lần xung đột, số khe thời gian chờ tối đa sẽ được giữ lại ở con số 1023."
+
+- Sai A: Bỏ qua giới hạn 1023 sau mười lần xung đột.
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000425 · `ext-l5-29` · L5 · true_false · mục 2.6.1
+
+Theo công thức T_MTBF = n/(v·R) trong giáo trình, khi giữ nguyên tốc độ truyền và tỉ lệ lỗi còn lại, tăng chiều dài bức điện n sẽ làm giảm thời gian trung bình giữa hai lần lỗi không phát hiện được. Phát biểu này đúng hay sai?
+
+- **A.** Đúng
+- **B.** Sai  ✅
+
+**Đáp án:** B. T_MTBF tỉ lệ thuận với n, nên tăng n làm T_MTBF tăng.
+
+- Trang PDF 83 (trang in 68): "T_MTBF = n/(v*R), với n là chiều dài bức điện tính bằng bit và v là tốc độ truyền tính bằng bit/s."
+
+- Sai A: Đảo chiều quan hệ trong công thức.
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000426 · `ext-l5-30` · L5 · true_false · mục 3.1.1
+
+Theo giáo trình, STP và UTP khác nhau ở điện trở đặc tính: STP thường là 150 Ω còn UTP thường là 120 Ω. Phát biểu này đúng hay sai?
+
+- **A.** Đúng
+- **B.** Sai  ✅
+
+**Đáp án:** B. Điện trở đặc tính của cả STP và UTP thường là 120 Ω; khác nhau ở lớp che chắn riêng cho từng đôi dây của STP.
+
+- Trang PDF 119 (trang in 104): "Sự khác nhau giữa STP và UTP ở chỗ, ngoài vỏ bọc chung bên ngoài của cả cáp thì STP còn có thêm một lớp che chắn riêng cho từng đôi dây, như thấy trên Hình 3.3. Điện trở đặc tính của STP và UTP thường là 120Ω."
+
+- Sai A: Cả hai thường là 120 Ω.
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000427 · `ext-l5-31` · L5 · true_false · mục 4.4.3
+
+Theo Bảng 4.8 của giáo trình, hàm Modbus 24 (Read FIFO Queue) được mọi bộ điều khiển Modicon hỗ trợ như các hàm cơ bản 03 và 16. Phát biểu này đúng hay sai?
+
+- **A.** Đúng
+- **B.** Sai  ✅
+
+**Đáp án:** B. Chú thích (1) của Bảng 4.8: các hàm 22, 23, 24 chỉ được 984-785 hỗ trợ.
+
+- Trang PDF 204 (trang in 189): "Bảng 4.8: 22 Mask Write 4X Register (1); 23 Read/Write 4X Registers (1); 24 Read FIFO Queue (1). (1) Hàm chỉ được 984-785 hỗ trợ"
+
+- Sai A: Bỏ qua chú thích ngoại lệ của bảng.
+
+- [ ] Đã đối chiếu với ảnh trang
+
+## KHANH-Q-000428 · `ext-l5-32` · L5 · true_false · mục 4.6.2
+
+Theo giáo trình, giống như các hệ thống khác có cấu trúc bus, mạng AS-I yêu cầu đặt trở đầu cuối ở hai đầu cáp truyền để tránh phản xạ tín hiệu. Phát biểu này đúng hay sai?
+
+- **A.** Đúng
+- **B.** Sai  ✅
+
+**Đáp án:** B. AS-I là ngoại lệ: không yêu cầu sử dụng trở đầu cuối.
+
+- Trang PDF 220 (trang in 205): "Không giống như các hệ thống khác có cấu trúc bus, AS-I không yêu cầu sử dụng trở đầu cuối."
+
+- Sai A: Bỏ qua ngoại lệ của AS-I.
+
+- [ ] Đã đối chiếu với ảnh trang
